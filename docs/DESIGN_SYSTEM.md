@@ -1,73 +1,42 @@
-# Design System Specification v2.0 — Ekosistem Digital PW IPM Jawa Tengah
+# Design System Specification v2.1 — Ekosistem Digital PW IPM Jawa Tengah
 
-Dokumen ini mengonsolidasikan **UI/UX Design Specification v1.0** dengan hasil audit visual, DOM, dan *computed CSS* terukur 1:1 dari website referensi resmi [`https://ipmlamongan.my.id/`](https://ipmlamongan.my.id/).
+Dokumen ini menetapkan sistem desain orisinal **PW IPM Jawa Tengah** dengan identitas warna **Sogan Bata Surakarta & Gold** (terinspirasi akar sejarah lahirnya IPM di Surakarta 1961 dan warna emas jas IPM) yang dipadukan dengan arsitektur layout Neo-Brutalist modern.
+
+Seluruh warna didefinisikan secara terpusat melalui **Semantic Design Tokens** di `frontend/src/styles/tokens.css` dan diekspos sebagai utilitas Tailwind CSS v4 via blok `@theme` di `frontend/src/app/globals.css`.
 
 ---
 
-## 1. Identitas Visual & Palet Warna Terukur
+## 1. Identitas Visual & Palet Warna Resmi (WCAG AA/AAA Verified)
 
-Seluruh warna didefinisikan sebagai CSS Custom Properties pada `frontend/src/styles/tokens.css` dan disinkronkan dengan Tailwind CSS v4.
-
-| CSS Token | HEX / Nilai | Kontras & Peran |
+| Semantic Token (`@theme` / `:root`) | HEX / Nilai | Kontras & Peran |
 |---|---|---|
-| `--hijau` | `#5CAF04` | Hijau primer cerah: tombol primer, tag eyebrow hero, bubble chat keluar, aksen gelombang |
-| `--hijau-aa` | `#388204` | Hijau WCAG AA (≥4.5:1 terhadap `#FFFFFF`): pill navbar aktif, tombol hamburger mobile, sublabel dropdown |
-| `--hijau-tua` | `#114E0E` | Hijau hutan gelap: seluruh teks utama, border neo-brutalist `2px–3px`, offset shadows, banner gelap, badan footer |
-| `--kuning` | `#F6BE07` | Amber/kuning energik: tombol CTA, stiker miring, garis bergelombang H2, highlight `<mark>`, hard offset shadow |
-| `--putih` | `#FFFFFF` | Latar kanvas utama & permukaan kartu |
-| `--krem` | `#F3F9E8` | Pita section *rounded* (`border-radius: 72px` desktop / `44px` mobile) & akordeon submenu mobile |
-| `--hijau-muda` | `#E4F3CF` | Hijau pistachio lembut: pill badge, lingkaran nomor pilar, lingkaran ikon emoji, item dropdown aktif |
-| `--garis` | `#CFE5B4` | Garis sage halus: border chip ringkas hero & dot pasif dropdown |
-| `--kuning-muda` | `#FFF3C4` | Kuning mentega lembut: latar featured card berita/artikel |
-| `--hijau-hover` | `#4F9C03` | State hover tombol hijau utama |
-| `--bayangan-kuning` | `#C99A00` | Bibir bawah tombol CTA kuning (`0 3px 0 #C99A00`) |
-| `--layar-hp` | `#F1F8E7` | Kanvas layar chat di dalam mockup iPhone hero |
+| `--brand-primary` (`brand-primary`) | `#C2410C` | **Terracotta Bata Surakarta** — tombol primer, tag eyebrow hero, gelembung chat keluar, gelombang tengah (**5.18:1** dgn putih, AA) |
+| `--brand-primary-hover` (`brand-primary-hover`) | `#A83608` | Hover fill tombol primer |
+| `--brand-aa` (`brand-aa`) | `#9A3412` | **Burnt Sogan AA** (**7.4:1** dgn putih, AAA) — pill navbar aktif, tombol hamburger mobile, sublabel dropdown |
+| `--brand-ink` (`brand-ink`) | `#2E140B` | **Deep Espresso-Mahogany** (**15.6:1** di atas putih, AAA) — seluruh teks utama, border Neo-Brutalist `2px–3px`, hard offset shadows, banner gelap, badan footer |
+| `--brand-dark` (`brand-dark`) | `#542212` | **Rich Mahogany Sogan** — stop kedua gradien permukaan gelap (`150deg, #2E140B → #542212`) |
+| `--brand-ink-deep` (`brand-ink-deep`) | `#1A0A05` | Bibir/bayangan terdalam tombol gelap & banner |
+| `--brand-accent` (`brand-accent`) | `#F5B700` | **Emas Pelajar IPM** (**10.1:1** dgn `#2E140B`, AAA) — tombol CTA emas, stiker miring, garis bergelombang H2, `<mark>`, offset shadow |
+| `--brand-accent-dark` (`brand-accent-dark`) | `#C48F00` | Bibir bawah tombol CTA emas (`0 3px 0`) |
+| `--brand-surface` (`brand-surface`) | `#FFF7ED` | **Warm Sand Cream** — pita section *rounded* (`72px` desktop / `44px` mobile) & akordeon mobile |
+| `--brand-tint` (`brand-tint`) | `#FFEDD5` | **Soft Peach-Sand** — pill badge, lingkaran nomor pilar, lingkaran ikon emoji, hover item dropdown |
+| `--brand-border` (`brand-border`) | `#FED7AA` | **Warm Terracotta Border** — border chip ringkas hero, garis putus-putus, gelombang jauh footer |
+| `--brand-highlight` (`brand-highlight`) | `#FEF3C7` | **Soft Butter-Gold** — latar featured card berita/artikel, callout TL;DR, box transparansi KPI |
+| `--brand-phone-bg` (`brand-phone-bg`) | `#FFF8F1` | Kanvas layar chat hangat di dalam mockup iPhone hero |
 
 ### Gradien & Tekstur Khas
-- **Graph-Paper Body Canvas**: `90px × 90px` grid garis `rgba(17, 78, 14, 0.05)` di atas `#FFFFFF`.
-- **Footer Dot Matrix**: `22px × 22px` radial dot `rgba(255, 255, 255, 0.07)` di atas `#114E0E`.
-- **Hero H1 Baris 1**: `linear-gradient(180deg, #5CAF04, #3D9606)` dengan `background-clip: text`.
-- **Hero H1 Baris 2**: `linear-gradient(180deg, #2F8208, #114E0E)` dengan `background-clip: text`.
-- **Dark Surface**: `linear-gradient(150deg, #114E0E, #1C6B16)` untuk kotak kutipan sambutan & banner CTA bawah.
-- **Footer Heading Gold**: `linear-gradient(180deg, #FFE98A 0%, #F6BE07 52%, #E3A400 100%)`.
+- **Warm Graph-Paper Body Canvas**: `90px × 90px` grid garis `rgba(46, 20, 11, 0.055)` di atas `#FFFFFF`.
+- **Footer Dot Matrix**: `22px × 22px` radial dot `rgba(255, 255, 255, 0.08)` di atas `#2E140B`.
+- **Hero H1 Baris 1**: `linear-gradient(180deg, #C2410C, #9A3412)` dengan `background-clip: text`.
+- **Hero H1 Baris 2**: `linear-gradient(180deg, #7C2D12, #2E140B)` dengan `background-clip: text`.
+- **Dark Surface**: `linear-gradient(150deg, #2E140B, #542212)` untuk kotak kutipan sambutan & banner CTA bawah.
+- **Footer Heading Gold**: `linear-gradient(180deg, #FFE98A 0%, #F5B700 52%, #D99B00 100%)`.
 
 ---
 
-## 2. Tipografi
+## 2. Tipografi & Sudut Asimetris
 
-| Token / Peran | Font Family | Skala Desktop (1440px) | Weight | Line Height |
-|---|---|---|---|---|
-| `--font-display` (Hero H1 & Nameplate 3D) | `Big Shoulders Display` (padanan Google Fonts bebas lisensi untuk proporsi *ultra-condensed* `Heading Now 26`) | `min(12.3vw, 224px)` (mobile `26vw`) | `900` | `0.9` |
-| `--font-judul` (H2, H3, Kartu, Footer) | `Bebas Neue` | H2 `clamp(36px, 5vw, 62px)` • H3 `30px–54px` • CTA H2 `clamp(44px, 7vw, 100px)` | `400` | `0.92–1.02` |
-| `--font-isi` (Body, UI, Form, Nav) | `Inter` | Body `16px` • Lead `18–20px` • Nav `14.5px` • Badge/Meta `12–13px` | `400 / 600 / 700` | `1.5–1.7` |
-
-Setiap heading H2 section membawa motif **garis kuning bergelombang** (`width: 92px; height: 12px; stroke: #F6BE07; stroke-width: 4`).
-
----
-
-## 3. Sudut Asimetris ("Speech-Bubble") & Neo-Brutalist Elevation
-
-- **Container horizontal**: `--sisi: clamp(24px, 7vw, 96px)` (`~1248px` lebar isi pada layar `1440px`).
-- **Padding section vertikal**: `88px` desktop, `64px` mobile (`<=600px`).
-- **Radius khas**:
-  - Pita krem (`.gz-krem`): `72px` (`44px` mobile).
-  - Banner CTA gelap (`.gz-kontak`): `64px 64px 64px 18px`.
-  - Kartu Pilar / Kutipan / Bento Berita: `40px 40px 40px 10px` (kartu genap berselang `40px 40px 10px 40px`).
-  - Kartu Artikel Editorial: `36px 36px 36px 10px`.
-  - Kartu Nilai / Galeri: `26px 26px 26px 8px` / `30px 30px 8px 30px`.
-  - Navbar, tombol, chip, filter: `999px`.
-- **Elevasi**:
-  - Tombol taktil (`.gz-tbl`): `border: 2px solid #114E0E; box-shadow: 0 5px 0 #114E0E` → hover `translateY(-2px)` (`0 7px 0`) → active `translateY(4px)` (`0 1px 0`).
-  - Stiker miring (`.gz-stiker`): `border: 3px solid #114E0E; box-shadow: 4px 4px 0 #114E0E; transform: rotate(-8deg)`.
-  - Hard offset shadow kuning: `8px 8px 0 #F6BE07` (kotak kutipan) & `9px 9px 0 #F6BE07` (3D trading card Ketum).
-  - Ambient card shadow: `0 24px 40px -32px rgba(17, 78, 14, 0.5)`.
-
----
-
-## 4. Breakpoint, Performa & Aksesibilitas
-
-- `<= 1180px`: Navbar horizontal beralih ke tombol hamburger lingkaran `#388204` (`46×46px`) dengan floating rounded drawer + akordeon krem `#F3F9E8`.
-- `<= 960px`: Grid Hero, Sambutan, Bento Berita, dan Banner CTA menjadi 1 kolom; Galeri mozaik menjadi 2 kolom; animasi latar kontinu dinonaktifkan (`animation: none`) untuk menjaga baterai dan FPS mobile.
-- `<= 600px`: Hero H1 membungkus rapi 2 baris penuh; tombol CTA menumpuk penuh; thumbnail artikel pindah ke atas teks (`order: -1`).
-- `@media (prefers-reduced-motion: reduce)`: Mematikan seluruh animasi gerak, parallax, dan gelombang secara penuh.
-- Fokus keyboard (`:focus-visible`) memakai outline kontras tinggi `#114E0E` / `#F6BE07` pada seluruh kontrol interaktif.
+- **Font Stack**: `Big Shoulders Display` (Hero H1 & Nameplate 3D), `Bebas Neue` (H2/H3/Footer), `Inter` (Body & UI).
+- **Container & Spacing**: `--sisi: clamp(24px, 7vw, 96px)`, padding vertikal section `88px` desktop (`64px` mobile).
+- **Sudut Asimetris ("Speech-Bubble")**: Band krem `72px` (`44px` mobile), Banner CTA `64px 64px 64px 18px`, Kartu Pilar/Kutipan/Bento `40px 40px 40px 10px`, Artikel `36px 36px 36px 10px`, Navbar/tombol/chip `999px`.
+- **Breakpoin & Aksesibilitas**: `<= 1180px` mobile hamburger drawer, `<= 960px` 1-kolom & deaktivasi animasi berat, penuh mendukung `@media (prefers-reduced-motion: reduce)` dan `:focus-visible`.

@@ -11,11 +11,11 @@ interface FooterProps {
 }
 
 const CADRES = [
-  { id: 1, emoji: "🌸", role: "Ipmawati", hijab: true, shirt: "#F6BE07", skin: "#F3C7A4" },
-  { id: 2, emoji: "😆", role: "Kader TI", hijab: false, shirt: "#F6BE07", skin: "#E7B48E" },
-  { id: 3, emoji: "👑", role: "Pelajar", hijab: true, shirt: "#F6BE07", skin: "#F1C39E" },
-  { id: 4, emoji: "🥰", role: "Fasilitator", hijab: false, shirt: "#F6BE07", skin: "#E2AD86" },
-  { id: 5, emoji: "🌷", role: "Literasi", hijab: true, shirt: "#F6BE07", skin: "#F3C7A4" },
+  { id: 1, emoji: "🌸", role: "Ipmawati", hijab: true, shirt: "#F5B700", skin: "#F3C7A4" },
+  { id: 2, emoji: "😆", role: "Kader TI", hijab: false, shirt: "#F5B700", skin: "#E7B48E" },
+  { id: 3, emoji: "👑", role: "Pelajar", hijab: true, shirt: "#F5B700", skin: "#F1C39E" },
+  { id: 4, emoji: "🥰", role: "Fasilitator", hijab: false, shirt: "#F5B700", skin: "#E2AD86" },
+  { id: 5, emoji: "🌷", role: "Literasi", hijab: true, shirt: "#F5B700", skin: "#F3C7A4" },
 ];
 
 export function Footer({ profile, departments }: FooterProps) {
@@ -25,7 +25,7 @@ export function Footer({ profile, departments }: FooterProps) {
   const triggerCadreJump = (cadreId: number) => {
     setJumpingId(cadreId);
     const now = Date.now();
-    const newBursts = ["💚", "⭐", "✨", "💛", "🌿"].map((symbol, idx) => ({
+    const newBursts = ["🧡", "⭐", "✨", "💛", "🔥"].map((symbol, idx) => ({
       key: now + idx,
       cadreId,
       symbol,
@@ -57,7 +57,7 @@ export function Footer({ profile, departments }: FooterProps) {
           aria-hidden="true"
         >
           <svg width="148" height="148" viewBox="0 0 148 148" fill="none">
-            <circle cx="74" cy="74" r="38" fill="#F6BE07" />
+            <circle cx="74" cy="74" r="38" fill="var(--brand-accent)" />
             {[0, 45, 90, 135, 180, 225, 270, 315].map((deg) => (
               <rect
                 key={deg}
@@ -66,7 +66,7 @@ export function Footer({ profile, departments }: FooterProps) {
                 width="8"
                 height="24"
                 rx="4"
-                fill="#F6BE07"
+                fill="var(--brand-accent)"
                 transform={`rotate(${deg} 74 74)`}
               />
             ))}
@@ -110,7 +110,7 @@ export function Footer({ profile, departments }: FooterProps) {
 
                 {/* Comic Speech-Bubble Emoji Above Head */}
                 <span
-                  className="animate-bob mb-2 flex h-9 w-9 items-center justify-center rounded-full border-2 border-[#114E0E] bg-white text-base shadow-[3px_3px_0_#114E0E] transition-transform group-hover:scale-110 sm:h-10 sm:w-10"
+                  className="animate-bob mb-2 flex h-9 w-9 items-center justify-center rounded-full border-2 border-brand-ink bg-white text-base shadow-[3px_3px_0_var(--brand-ink)] transition-transform group-hover:scale-110 sm:h-10 sm:w-10"
                   style={{ animationDelay: `${idx * 0.35}s` }}
                 >
                   {cadre.emoji}
@@ -122,20 +122,20 @@ export function Footer({ profile, departments }: FooterProps) {
                   height="112"
                   viewBox="0 0 86 112"
                   fill="none"
-                  className="w-[62px] sm:w-[86px] drop-shadow-[0_6px_0_rgba(17,78,14,0.22)]"
+                  className="w-[62px] sm:w-[86px] drop-shadow-[0_6px_0_rgba(46,20,11,0.22)]"
                   aria-hidden="true"
                 >
                   {/* Yellow IPM Jas Torso */}
                   <path
                     d="M14 112C14 82 24 72 43 72C62 72 72 82 72 112H14Z"
                     fill={cadre.shirt}
-                    stroke="#114E0E"
+                    stroke="var(--brand-ink)"
                     strokeWidth="3"
                   />
                   {/* White inner collar */}
-                  <path d="M35 72L43 88L51 72H35Z" fill="#FFFFFF" stroke="#114E0E" strokeWidth="2.2" />
+                  <path d="M35 72L43 88L51 72H35Z" fill="#FFFFFF" stroke="var(--brand-ink)" strokeWidth="2.2" />
                   {/* IPM Badge */}
-                  <circle cx="56" cy="91" r="4" fill="#5CAF04" stroke="#114E0E" strokeWidth="1.8" />
+                  <circle cx="56" cy="91" r="4" fill="var(--brand-primary)" stroke="var(--brand-ink)" strokeWidth="1.8" />
 
                   {cadre.hijab ? (
                     <>
@@ -143,30 +143,30 @@ export function Footer({ profile, departments }: FooterProps) {
                       <path
                         d="M21 50C21 31 30 22 43 22C56 22 65 31 65 50L67 78C58 84 28 84 19 78L21 50Z"
                         fill="#FFF8E1"
-                        stroke="#114E0E"
+                        stroke="var(--brand-ink)"
                         strokeWidth="3"
                       />
-                      <circle cx="43" cy="48" r="15" fill={cadre.skin} stroke="#114E0E" strokeWidth="2.5" />
+                      <circle cx="43" cy="48" r="15" fill={cadre.skin} stroke="var(--brand-ink)" strokeWidth="2.5" />
                     </>
                   ) : (
                     <>
                       {/* Face + Neat Black Peci */}
-                      <circle cx="43" cy="50" r="16" fill={cadre.skin} stroke="#114E0E" strokeWidth="2.8" />
+                      <circle cx="43" cy="50" r="16" fill={cadre.skin} stroke="var(--brand-ink)" strokeWidth="2.8" />
                       <path
                         d="M26 39C27 28 34 24 43 24C52 24 59 28 60 39H26Z"
-                        fill="#114E0E"
-                        stroke="#114E0E"
+                        fill="var(--brand-ink)"
+                        stroke="var(--brand-ink)"
                         strokeWidth="2.5"
                       />
                     </>
                   )}
 
                   {/* Cheerful Face */}
-                  <circle cx="37.5" cy="48" r="2.2" fill="#114E0E" />
-                  <circle cx="48.5" cy="48" r="2.2" fill="#114E0E" />
+                  <circle cx="37.5" cy="48" r="2.2" fill="var(--brand-ink)" />
+                  <circle cx="48.5" cy="48" r="2.2" fill="var(--brand-ink)" />
                   <path
                     d="M38 55C40.5 58 45.5 58 48 55"
-                    stroke="#114E0E"
+                    stroke="var(--brand-ink)"
                     strokeWidth="2.4"
                     strokeLinecap="round"
                   />
@@ -176,9 +176,9 @@ export function Footer({ profile, departments }: FooterProps) {
           })}
         </div>
 
-        {/* 3 Layered Animated Horizontal Wave Hills */}
+        {/* 3 Layered Animated Horizontal Wave Hills (Sogan Bata Surakarta Palette) */}
         <div className="pointer-events-none absolute inset-x-0 bottom-0 z-20 h-[76px] overflow-hidden" aria-hidden="true">
-          {/* Far Light Green Wave */}
+          {/* Far Warm Terracotta Tint Wave */}
           <svg
             className="animate-wave-1 absolute bottom-5 left-0 h-[56px] w-[200%]"
             viewBox="0 0 1440 80"
@@ -186,10 +186,10 @@ export function Footer({ profile, departments }: FooterProps) {
           >
             <path
               d="M0,36 C180,0 360,72 540,36 C720,0 900,72 1080,36 C1260,0 1350,54 1440,36 L1440,80 L0,80 Z"
-              fill="#CFE5B4"
+              fill="var(--brand-border)"
             />
           </svg>
-          {/* Mid Vibrant Green Wave */}
+          {/* Mid Vibrant Sogan Bata Wave */}
           <svg
             className="animate-wave-2 absolute bottom-2 left-0 h-[52px] w-[200%]"
             viewBox="0 0 1440 80"
@@ -197,10 +197,10 @@ export function Footer({ profile, departments }: FooterProps) {
           >
             <path
               d="M0,40 C240,76 480,4 720,40 C960,76 1200,4 1440,40 L1440,80 L0,80 Z"
-              fill="#5CAF04"
+              fill="var(--brand-primary)"
             />
           </svg>
-          {/* Front Deep Forest Green Wave Joining Footer Body */}
+          {/* Front Deep Espresso Sogan Wave Joining Footer Body */}
           <svg
             className="animate-wave-3 absolute -bottom-1 left-0 h-[44px] w-[200%]"
             viewBox="0 0 1440 80"
@@ -208,20 +208,20 @@ export function Footer({ profile, departments }: FooterProps) {
           >
             <path
               d="M0,32 C180,68 360,8 540,38 C720,68 900,8 1080,38 C1260,68 1350,20 1440,32 L1440,80 L0,80 Z"
-              fill="#114E0E"
+              fill="var(--brand-ink)"
             />
           </svg>
         </div>
       </div>
 
-      {/* MAIN DARK GREEN DOT-MATRIX BODY (#114E0E) */}
+      {/* MAIN DEEP ESPRESSO SOGAN DOT-MATRIX BODY */}
       <div className="g-badan">
         <div className="relative z-10 mx-auto max-w-[1280px]">
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-[minmax(280px,1fr)_minmax(0,2fr)] lg:gap-14">
             {/* Left Brand Column */}
             <div className="relative">
               <div
-                className="pointer-events-none absolute -top-10 -left-10 h-44 w-44 rounded-full bg-[#5CAF04]/25 blur-3xl"
+                className="pointer-events-none absolute -top-10 -left-10 h-44 w-44 rounded-full bg-brand-primary/25 blur-3xl"
                 aria-hidden="true"
               />
               <div className="relative flex items-center gap-4">
@@ -231,9 +231,9 @@ export function Footer({ profile, departments }: FooterProps) {
                     className="m-0 text-[38px] leading-none tracking-[0.02em] text-white"
                     style={{ fontFamily: "var(--font-judul)" }}
                   >
-                    PW IPM JAWA TENGAH <span className="text-[#F6BE07]">✦</span>
+                    PW IPM JAWA TENGAH <span className="text-brand-accent">✦</span>
                   </h2>
-                  <p className="mt-1 text-[13px] font-bold tracking-[0.04em] text-[#E4F3CF] uppercase">
+                  <p className="mt-1 text-[13px] font-bold tracking-[0.04em] text-brand-tint uppercase">
                     {profile.periodLabel}
                   </p>
                 </div>
@@ -245,7 +245,7 @@ export function Footer({ profile, departments }: FooterProps) {
               </p>
 
               {/* Liquid-Glass Hashtag Pill */}
-              <div className="mt-5 inline-flex items-center gap-2 rounded-full px-4 py-2 text-[13.5px] font-bold text-[#F6BE07] g-glass">
+              <div className="mt-5 inline-flex items-center gap-2 rounded-full px-4 py-2 text-[13.5px] font-bold text-brand-accent g-glass">
                 <span>⚡</span>
                 <span>#PelajarBerkemajuanJateng</span>
               </div>
@@ -264,7 +264,7 @@ export function Footer({ profile, departments }: FooterProps) {
                     target="_blank"
                     rel="noreferrer"
                     aria-label={s.name}
-                    className="g-glass flex h-11 w-11 items-center justify-center rounded-full text-[12px] font-extrabold text-white transition hover:-translate-y-1 hover:bg-[#F6BE07] hover:text-[#114E0E]"
+                    className="g-glass flex h-11 w-11 items-center justify-center rounded-full text-[12px] font-extrabold text-white transition hover:-translate-y-1 hover:bg-brand-accent hover:text-brand-ink"
                   >
                     {s.icon}
                   </a>
@@ -321,7 +321,7 @@ export function Footer({ profile, departments }: FooterProps) {
             <p className="m-0 text-[13.5px] font-semibold text-white/80">
               © {new Date().getFullYear()} PW IPM Jawa Tengah. Hak cipta dilindungi.
             </p>
-            <p className="m-0 text-[13px] font-semibold text-[#E4F3CF]">
+            <p className="m-0 text-[13px] font-semibold text-brand-tint">
               Ekosistem Shared Platform • Dikembangkan oleh Tim Digital PW IPM Jateng
             </p>
             <button

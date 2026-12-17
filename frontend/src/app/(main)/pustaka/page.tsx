@@ -24,23 +24,23 @@ export default function PustakaPage() {
         topSticker="UNDUH GRATIS"
         bottomSticker="BACA ONLINE"
         rightWidget={
-          <div className="rounded-[24px] bg-[#F3F9E8] p-5">
+          <div className="rounded-[24px] bg-brand-surface p-5">
             {/* Custom SVG Bookshelf Motif matching ipmlamongan.my.id /pustaka */}
-            <div className="flex items-end justify-center gap-3 pb-3 border-b-4 border-[#114E0E]">
-              <div className="flex h-28 w-12 items-center justify-center rounded-t-xl border-2 border-[#114E0E] bg-[#5CAF04] text-white font-bold text-xs [writing-mode:vertical-rl]">
+            <div className="flex items-end justify-center gap-3 pb-3 border-b-4 border-brand-ink">
+              <div className="flex h-28 w-12 items-center justify-center rounded-t-xl border-2 border-brand-ink bg-brand-primary text-white font-bold text-xs [writing-mode:vertical-rl]">
                 TANFIDZ
               </div>
-              <div className="flex h-36 w-14 items-center justify-center rounded-t-xl border-2 border-[#114E0E] bg-[#114E0E] text-[#F6BE07] font-bold text-xs [writing-mode:vertical-rl]">
+              <div className="flex h-36 w-14 items-center justify-center rounded-t-xl border-2 border-brand-ink bg-brand-ink text-brand-accent font-bold text-xs [writing-mode:vertical-rl]">
                 MODUL SPI
               </div>
-              <div className="flex h-24 w-12 items-center justify-center rounded-t-xl border-2 border-[#114E0E] bg-[#F6BE07] text-[#114E0E] font-bold text-xs [writing-mode:vertical-rl]">
+              <div className="flex h-24 w-12 items-center justify-center rounded-t-xl border-2 border-brand-ink bg-brand-accent text-brand-ink font-bold text-xs [writing-mode:vertical-rl]">
                 BRANDING
               </div>
-              <div className="flex h-32 w-12 -rotate-6 items-center justify-center rounded-t-xl border-2 border-[#114E0E] bg-white text-[#114E0E] font-bold text-xs [writing-mode:vertical-rl]">
+              <div className="flex h-32 w-12 -rotate-6 items-center justify-center rounded-t-xl border-2 border-brand-ink bg-white text-brand-ink font-bold text-xs [writing-mode:vertical-rl]">
                 ANTOLOGI
               </div>
             </div>
-            <div className="mt-3 text-center text-[13px] font-extrabold text-[#114E0E]">
+            <div className="mt-3 text-center text-[13px] font-extrabold text-brand-ink">
               📚 {items.length} Koleksi Dokumen Siap Baca
             </div>
           </div>

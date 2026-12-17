@@ -30,7 +30,7 @@ export default async function DepartmentAgendaPage({
         </p>
 
         {agendas.length === 0 ? (
-          <div className="gz-card-neo p-8 text-center font-bold text-[#114E0E]">
+          <div className="gz-card-neo p-8 text-center font-bold text-brand-ink">
             Belum ada agenda terjadwal untuk {dept.shortName}.
           </div>
         ) : (

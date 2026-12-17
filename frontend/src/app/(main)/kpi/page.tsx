@@ -29,13 +29,13 @@ export default function KpiPage() {
         topSticker="VERIFIED"
         bottomSticker="AKUNTABEL"
         rightWidget={
-          <div className="rounded-[24px] bg-gradient-to-br from-[#114E0E] to-[#1C6B16] p-5 text-white">
-            <div className="text-[12px] font-extrabold tracking-wide text-[#E4F3CF] uppercase">
+          <div className="rounded-[24px] bg-gradient-to-br from-brand-ink to-brand-dark p-5 text-white">
+            <div className="text-[12px] font-extrabold tracking-wide text-brand-tint uppercase">
               📊 Ringkasan Periode Aktif
             </div>
             <div className="mt-3 flex items-baseline gap-2">
               <span
-                className="text-[68px] leading-none text-[#F6BE07]"
+                className="text-[68px] leading-none text-brand-accent"
                 style={{ fontFamily: "var(--font-judul)" }}
               >
                 {avgPct}%
@@ -45,12 +45,12 @@ export default function KpiPage() {
             <div className="mt-4 grid grid-cols-2 gap-2.5 text-center">
               <div className="rounded-2xl bg-white/12 p-3">
                 <div
-                  className="text-[32px] leading-none text-[#F6BE07]"
+                  className="text-[32px] leading-none text-brand-accent"
                   style={{ fontFamily: "var(--font-judul)" }}
                 >
                   {kpis.length}
                 </div>
-                <div className="mt-0.5 text-[11.5px] font-bold text-[#E4F3CF]">Indikator Publik</div>
+                <div className="mt-0.5 text-[11.5px] font-bold text-brand-tint">Indikator Publik</div>
               </div>
               <div className="rounded-2xl bg-white/12 p-3">
                 <div
@@ -59,7 +59,7 @@ export default function KpiPage() {
                 >
                   100%
                 </div>
-                <div className="mt-0.5 text-[11.5px] font-bold text-[#E4F3CF]">Terverifikasi</div>
+                <div className="mt-0.5 text-[11.5px] font-bold text-brand-tint">Terverifikasi</div>
               </div>
             </div>
           </div>

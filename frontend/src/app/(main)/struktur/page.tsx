@@ -32,12 +32,12 @@ export default function StrukturPage() {
             {departments.slice(0, 6).map((dept, idx) => (
               <div
                 key={dept.id}
-                className={`rounded-2xl border-2 border-[#114E0E] p-3 ${
+                className={`rounded-2xl border-2 border-brand-ink p-3 ${
                   idx % 3 === 0
-                    ? "bg-[#F6BE07] text-[#114E0E]"
+                    ? "bg-brand-accent text-brand-ink"
                     : idx % 3 === 1
-                      ? "bg-[#114E0E] text-white"
-                      : "bg-[#F3F9E8] text-[#114E0E]"
+                      ? "bg-brand-ink text-white"
+                      : "bg-brand-surface text-brand-ink"
                 }`}
               >
                 <div className="text-xl">{dept.emoji}</div>

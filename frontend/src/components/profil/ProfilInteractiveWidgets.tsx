@@ -11,7 +11,7 @@ export function PilarStoriesWidget({ pillars }: { pillars: MovementPillar[] }) {
   const prev = () => setActiveIdx((i) => (i - 1 + pillars.length) % pillars.length);
 
   return (
-    <div className="rounded-[24px] bg-gradient-to-br from-[#114E0E] to-[#1C6B16] p-5 text-white">
+    <div className="rounded-[24px] bg-gradient-to-br from-brand-ink to-brand-dark p-5 text-white">
       {/* Instagram-Stories style 4 progress bars */}
       <div className="mb-4 grid grid-cols-4 gap-1.5">
         {pillars.map((p, idx) => (
@@ -24,20 +24,20 @@ export function PilarStoriesWidget({ pillars }: { pillars: MovementPillar[] }) {
           >
             <span
               className={`block h-full rounded-full transition-all duration-300 ${
-                idx <= activeIdx ? "w-full bg-[#F6BE07]" : "w-0 bg-[#F6BE07]"
+                idx <= activeIdx ? "w-full bg-brand-accent" : "w-0 bg-brand-accent"
               }`}
             />
           </button>
         ))}
       </div>
 
-      <div className="flex items-center justify-between text-[12px] font-bold text-[#E4F3CF]">
+      <div className="flex items-center justify-between text-[12px] font-bold text-brand-tint">
         <span>PILAR {current.number} / 0{pillars.length}</span>
         <span>PW IPM JATENG</span>
       </div>
 
       <h3
-        className="mt-3 mb-2 text-[34px] leading-none font-normal text-[#F6BE07]"
+        className="mt-3 mb-2 text-[34px] leading-none font-normal text-brand-accent"
         style={{ fontFamily: "var(--font-judul)" }}
       >
         {current.title}
@@ -50,7 +50,7 @@ export function PilarStoriesWidget({ pillars }: { pillars: MovementPillar[] }) {
         {current.highlights.map((h) => (
           <span
             key={h}
-            className="rounded-full bg-white/15 px-2.5 py-0.5 text-[11px] font-bold text-[#FFF3C4]"
+            className="rounded-full bg-white/15 px-2.5 py-0.5 text-[11px] font-bold text-brand-highlight"
           >
             ✦ {h}
           </span>
@@ -68,7 +68,7 @@ export function PilarStoriesWidget({ pillars }: { pillars: MovementPillar[] }) {
         <button
           type="button"
           onClick={next}
-          className="rounded-full bg-[#F6BE07] px-3 py-1 text-[12px] font-extrabold text-[#114E0E] hover:bg-[#FFF3C4]"
+          className="rounded-full bg-brand-accent px-3 py-1 text-[12px] font-extrabold text-brand-ink hover:bg-brand-highlight"
         >
           Lanjut →
         </button>
@@ -78,12 +78,12 @@ export function PilarStoriesWidget({ pillars }: { pillars: MovementPillar[] }) {
 }
 
 const BRAND_SWATCHES = [
-  { name: "Hijau Primer", hex: "#5CAF04", text: "#FFFFFF", role: "CTA, Tag, Aksen Utama" },
-  { name: "Hijau AA", hex: "#388204", text: "#FFFFFF", role: "Nav Aktif & Aksesibilitas" },
-  { name: "Hijau Hutan", hex: "#114E0E", text: "#FFFFFF", role: "Teks, Border, Footer" },
-  { name: "Kuning Pelajar", hex: "#F6BE07", text: "#114E0E", role: "Stiker, CTA, Highlight" },
-  { name: "Krem Lembut", hex: "#F3F9E8", text: "#114E0E", role: "Pita Section 72px" },
-  { name: "Hijau Pistachio", hex: "#E4F3CF", text: "#114E0E", role: "Badge & Lingkaran Ikon" },
+  { name: "Terracotta Bata", hex: "#C2410C", text: "#FFFFFF", role: "CTA Primer, Tag, Gelombang" },
+  { name: "Sogan AA", hex: "#9A3412", text: "#FFFFFF", role: "Nav Aktif & Aksesibilitas" },
+  { name: "Espresso Sogan", hex: "#2E140B", text: "#FFFFFF", role: "Teks, Border, Banner & Footer" },
+  { name: "Emas Pelajar", hex: "#F5B700", text: "#2E140B", role: "Stiker, CTA Emas, Highlight" },
+  { name: "Krem Pasir", hex: "#FFF7ED", text: "#2E140B", role: "Pita Section 72px" },
+  { name: "Peach Lembut", hex: "#FFEDD5", text: "#2E140B", role: "Badge & Lingkaran Ikon" },
 ];
 
 export function ColorIdentitySwatches() {
@@ -106,7 +106,7 @@ export function ColorIdentitySwatches() {
           key={s.hex}
           type="button"
           onClick={() => copyColor(s.hex)}
-          className="group overflow-hidden rounded-[26px_26px_26px_8px] border-2 border-[#114E0E] bg-white text-left shadow-[4px_4px_0_#114E0E] transition hover:-translate-y-1"
+          className="group overflow-hidden rounded-[26px_26px_26px_8px] border-2 border-brand-ink bg-white text-left shadow-[4px_4px_0_var(--brand-ink)] transition hover:-translate-y-1"
         >
           <div
             className="flex h-24 items-end justify-between p-3"
@@ -117,8 +117,8 @@ export function ColorIdentitySwatches() {
             </span>
           </div>
           <div className="p-3">
-            <div className="text-[13.5px] font-extrabold text-[#114E0E]">{s.name}</div>
-            <div className="mt-0.5 text-[11.5px] font-semibold text-[#388204]">{s.role}</div>
+            <div className="text-[13.5px] font-extrabold text-brand-ink">{s.name}</div>
+            <div className="mt-0.5 text-[11.5px] font-semibold text-brand-aa">{s.role}</div>
           </div>
         </button>
       ))}

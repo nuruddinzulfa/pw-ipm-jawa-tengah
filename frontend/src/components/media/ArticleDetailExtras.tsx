@@ -19,7 +19,7 @@ export function ReadingProgressBar() {
 
   return (
     <div
-      className="fixed top-0 left-0 z-[100] h-1.5 w-full bg-[#114E0E]/15"
+      className="fixed top-0 left-0 z-[100] h-1.5 w-full bg-brand-ink/15"
       role="progressbar"
       aria-valuenow={Math.round(progress)}
       aria-valuemin={0}
@@ -27,7 +27,7 @@ export function ReadingProgressBar() {
       aria-label="Progres membaca artikel"
     >
       <div
-        className="h-full bg-[#F6BE07] transition-[width] duration-100"
+        className="h-full bg-brand-accent transition-[width] duration-100"
         style={{ width: `${progress}%` }}
       />
     </div>
@@ -59,8 +59,8 @@ export function ShareArticleBar({ title }: { title: string }) {
   ];
 
   return (
-    <div className="my-10 rounded-[32px] border-2 border-[#114E0E] bg-[#F3F9E8] p-6">
-      <div className="mb-3 text-[14px] font-extrabold text-[#114E0E]">
+    <div className="my-10 rounded-[32px] border-2 border-brand-ink bg-brand-surface p-6">
+      <div className="mb-3 text-[14px] font-extrabold text-brand-ink">
         📤 Kirim ke temanmu biar makin ramai diskusinya:
       </div>
       <div className="flex flex-wrap gap-2.5">
@@ -70,7 +70,7 @@ export function ShareArticleBar({ title }: { title: string }) {
             href={ch.href}
             target="_blank"
             rel="noreferrer"
-            className="rounded-full border-2 border-[#114E0E] bg-white px-4 py-1.5 text-[13px] font-extrabold text-[#114E0E] shadow-[0_3px_0_#114E0E] transition hover:-translate-y-0.5 hover:bg-[#F6BE07]"
+            className="rounded-full border-2 border-brand-ink bg-white px-4 py-1.5 text-[13px] font-extrabold text-brand-ink shadow-[0_3px_0_var(--brand-ink)] transition hover:-translate-y-0.5 hover:bg-brand-accent"
           >
             {ch.label}
           </a>
@@ -78,7 +78,7 @@ export function ShareArticleBar({ title }: { title: string }) {
         <button
           type="button"
           onClick={handleCopy}
-          className="rounded-full border-2 border-[#114E0E] bg-[#F6BE07] px-4 py-1.5 text-[13px] font-extrabold text-[#114E0E] shadow-[0_3px_0_#114E0E] transition hover:-translate-y-0.5"
+          className="rounded-full border-2 border-brand-ink bg-brand-accent px-4 py-1.5 text-[13px] font-extrabold text-brand-ink shadow-[0_3px_0_var(--brand-ink)] transition hover:-translate-y-0.5"
         >
           {copied ? "✓ Tautan Tersalin!" : "🔗 Salin Tautan"}
         </button>

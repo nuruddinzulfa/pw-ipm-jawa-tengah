@@ -24,13 +24,13 @@ export function KpiPublicExplorer({ kpis, departments }: KpiPublicExplorerProps)
     <section className="gz-sek pt-4">
       <div className="mx-auto max-w-[1280px]">
         {/* Governance & Privacy Callout (BR-11..BR-13, BR-17) */}
-        <div className="mb-8 rounded-[30px_30px_30px_10px] border-2 border-[#114E0E] bg-[#FFF3C4] p-5 shadow-[5px_5px_0_#114E0E]">
+        <div className="mb-8 rounded-[30px_30px_30px_10px] border-2 border-brand-ink bg-brand-highlight p-5 shadow-[5px_5px_0_var(--brand-ink)]">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <div className="text-[13px] font-extrabold tracking-wide text-[#114E0E] uppercase">
+              <div className="text-[13px] font-extrabold tracking-wide text-brand-ink uppercase">
                 🔒 Prinsip Transparansi & Privasi KPI (BR-12 & BR-13)
               </div>
-              <p className="mt-1 mb-0 text-[14px] font-semibold text-[#114E0E]/90">
+              <p className="mt-1 mb-0 text-[14px] font-semibold text-brand-ink/90">
                 Halaman ini hanya menampilkan indikator yang telah lolos{" "}
                 <strong>Verifikasi Super Admin (Approved)</strong> dan secara terpisah disetujui
                 untuk publik (<strong>Public</strong>). File bukti pendukung internal tetap bersifat
@@ -51,10 +51,10 @@ export function KpiPublicExplorer({ kpis, departments }: KpiPublicExplorerProps)
               key={tab.key}
               type="button"
               onClick={() => setScope(tab.key)}
-              className={`rounded-full border-2 border-[#114E0E] px-4 py-2 text-[13.5px] font-extrabold transition ${
+              className={`rounded-full border-2 border-brand-ink px-4 py-2 text-[13.5px] font-extrabold transition ${
                 scope === tab.key
-                  ? "bg-[#388204] text-white shadow-[0_3px_0_#114E0E]"
-                  : "bg-white text-[#114E0E] hover:bg-[#E4F3CF]"
+                  ? "bg-brand-aa text-white shadow-[0_3px_0_var(--brand-ink)]"
+                  : "bg-white text-brand-ink hover:bg-brand-tint"
               }`}
             >
               {tab.label}

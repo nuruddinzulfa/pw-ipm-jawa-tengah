@@ -44,21 +44,21 @@ export default function ProfilPage() {
         <div className="mx-auto max-w-[1280px]">
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
             <div className="gz-card-neo p-7 sm:p-9">
-              <span className="rounded-full bg-[#E4F3CF] px-3 py-1 text-[12px] font-extrabold text-[#114E0E]">
+              <span className="rounded-full bg-brand-tint px-3 py-1 text-[12px] font-extrabold text-brand-ink">
                 SEJARAH SINGKAT
               </span>
               <h2 className="gz-h mt-3">RUMAH KELAHIRAN IPM</h2>
-              <p className="mt-5 text-[15.5px] leading-[1.75] font-medium text-[#114E0E]/90">
+              <p className="mt-5 text-[15.5px] leading-[1.75] font-medium text-brand-ink/90">
                 {profile.history}
               </p>
             </div>
 
-            <div className="rounded-[34px_34px_34px_10px] border-[2.5px] border-[#114E0E] bg-[#114E0E] p-7 text-white shadow-[8px_8px_0_#F6BE07] sm:p-9">
-              <span className="rounded-full bg-[#F6BE07] px-3 py-1 text-[12px] font-extrabold text-[#114E0E]">
+            <div className="rounded-[34px_34px_34px_10px] border-[2.5px] border-brand-ink bg-brand-ink p-7 text-white shadow-[8px_8px_0_var(--brand-accent)] sm:p-9">
+              <span className="rounded-full bg-brand-accent px-3 py-1 text-[12px] font-extrabold text-brand-ink">
                 VISI & MISI {profile.periodLabel}
               </span>
               <h2
-                className="mt-3 mb-3 text-[44px] leading-none font-normal text-[#F6BE07]"
+                className="mt-3 mb-3 text-[44px] leading-none font-normal text-brand-accent"
                 style={{ fontFamily: "var(--font-judul)" }}
               >
                 VISI GERAKAN
@@ -68,8 +68,8 @@ export default function ProfilPage() {
               </p>
               <ul className="mt-5 space-y-2.5 pl-0 list-none">
                 {profile.missions.map((m, idx) => (
-                  <li key={idx} className="flex items-start gap-3 text-[14.5px] font-medium text-[#E4F3CF]">
-                    <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#F6BE07] text-[12px] font-extrabold text-[#114E0E]">
+                  <li key={idx} className="flex items-start gap-3 text-[14.5px] font-medium text-brand-tint">
+                    <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-accent text-[12px] font-extrabold text-brand-ink">
                       {idx + 1}
                     </span>
                     <span>{m}</span>
@@ -97,10 +97,10 @@ export default function ProfilPage() {
             {HIERARCHY_TIERS.map((tier) => (
               <div
                 key={tier.code}
-                className={`rounded-[28px_28px_28px_8px] border-2 border-[#114E0E] p-5 ${
+                className={`rounded-[28px_28px_28px_8px] border-2 border-brand-ink p-5 ${
                   tier.current
-                    ? "bg-[#F6BE07] text-[#114E0E] shadow-[6px_6px_0_#114E0E] -translate-y-1"
-                    : "bg-white text-[#114E0E] shadow-[0_14px_26px_-18px_rgba(17,78,14,0.45)]"
+                    ? "bg-brand-accent text-brand-ink shadow-[6px_6px_0_var(--brand-ink)] -translate-y-1"
+                    : "bg-white text-brand-ink shadow-[0_14px_26px_-18px_rgba(46,20,11,0.45)]"
                 }`}
               >
                 <div
@@ -129,17 +129,17 @@ export default function ProfilPage() {
             {profile.milestones.map((ms, idx) => (
               <article
                 key={ms.year}
-                className={`rounded-[32px_32px_32px_8px] border-2 border-[#114E0E] p-6 ${
+                className={`rounded-[32px_32px_32px_8px] border-2 border-brand-ink p-6 ${
                   idx === profile.milestones.length - 1
-                    ? "bg-[#114E0E] text-white shadow-[6px_6px_0_#F6BE07]"
-                    : "bg-white text-[#114E0E] shadow-[5px_5px_0_#114E0E]"
+                    ? "bg-brand-ink text-white shadow-[6px_6px_0_var(--brand-accent)]"
+                    : "bg-white text-brand-ink shadow-[5px_5px_0_var(--brand-ink)]"
                 }`}
               >
                 <span
                   className={`inline-block rounded-full px-3 py-0.5 text-[24px] leading-none ${
                     idx === profile.milestones.length - 1
-                      ? "bg-[#F6BE07] text-[#114E0E]"
-                      : "bg-[#E4F3CF] text-[#114E0E]"
+                      ? "bg-brand-accent text-brand-ink"
+                      : "bg-brand-tint text-brand-ink"
                   }`}
                   style={{ fontFamily: "var(--font-judul)" }}
                 >

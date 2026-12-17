@@ -46,7 +46,7 @@ export default function HomePage() {
               <span className="baris-2">{profile.heroTitleLine2}</span>
             </h1>
 
-            <p className="mt-5 max-w-[540px] text-[16px] leading-[1.65] font-semibold text-[#114E0E]">
+            <p className="mt-5 max-w-[540px] text-[16px] leading-[1.65] font-semibold text-brand-ink">
               {profile.heroDescription}
             </p>
 
@@ -63,7 +63,7 @@ export default function HomePage() {
               {profile.heroChips.map((chip) => (
                 <li
                   key={chip}
-                  className="rounded-full border-2 border-[#CFE5B4] bg-white/85 px-4 py-1.5 text-[13px] font-bold text-[#114E0E]"
+                  className="rounded-full border-2 border-brand-border bg-white/85 px-4 py-1.5 text-[13px] font-bold text-brand-ink"
                 >
                   {chip}
                 </li>
@@ -93,14 +93,14 @@ export default function HomePage() {
 
           <div>
             <h2 className="gz-h">PESAN DARI KETUM</h2>
-            <p className="mt-5 text-[clamp(17px,1.7vw,20px)] leading-relaxed font-semibold text-[#114E0E]">
+            <p className="mt-5 text-[clamp(17px,1.7vw,20px)] leading-relaxed font-semibold text-brand-ink">
               {profile.chairman.greetingLead}
             </p>
 
             {/* Dark Green Tilted Quote Card */}
             <blockquote className="gz-kutip mx-0 my-6">
               <span
-                className="pointer-events-none mb-2 block text-[46px] leading-none text-[#F6BE07]"
+                className="pointer-events-none mb-2 block text-[46px] leading-none text-brand-accent"
                 style={{ fontFamily: "var(--font-judul)" }}
                 aria-hidden="true"
               >
@@ -120,16 +120,16 @@ export default function HomePage() {
               {profile.chairman.values.map((val) => {
                 const bg =
                   val.variant === "green"
-                    ? "bg-[#5CAF04] text-white"
+                    ? "bg-brand-primary text-white"
                     : val.variant === "yellow"
-                      ? "bg-[#F6BE07] text-[#114E0E]"
-                      : "bg-white text-[#114E0E]";
+                      ? "bg-brand-accent text-brand-ink"
+                      : "bg-white text-brand-ink";
                 return (
                   <li
                     key={val.title}
-                    className={`rounded-[26px_26px_26px_8px] border-2 border-[#114E0E] p-4 shadow-[0_5px_0_#114E0E] ${bg}`}
+                    className={`rounded-[26px_26px_26px_8px] border-2 border-brand-ink p-4 shadow-[0_5px_0_var(--brand-ink)] ${bg}`}
                   >
-                    <span className="mb-2.5 flex h-10 w-10 items-center justify-center rounded-full border border-[#114E0E]/20 bg-[#FFF3C4] text-[20px]">
+                    <span className="mb-2.5 flex h-10 w-10 items-center justify-center rounded-full border border-brand-ink/20 bg-brand-highlight text-[20px]">
                       {val.emoji}
                     </span>
                     <div className="text-[15.5px] font-extrabold">{val.title}</div>
@@ -141,15 +141,15 @@ export default function HomePage() {
               })}
             </ul>
 
-            <p className="border-l-[5px] border-[#F6BE07] pl-4 text-[15px] leading-relaxed font-semibold text-[#114E0E]/90">
+            <p className="border-l-[5px] border-brand-accent pl-4 text-[15px] leading-relaxed font-semibold text-brand-ink/90">
               {profile.chairman.closing}
             </p>
 
             <div className="mt-7 flex flex-wrap items-center justify-between gap-4">
               <div>
-                <div className="text-[13px] font-bold text-[#388204]">Salam hangat,</div>
+                <div className="text-[13px] font-bold text-brand-aa">Salam hangat,</div>
                 <div
-                  className="text-[32px] leading-none text-[#114E0E]"
+                  className="text-[32px] leading-none text-brand-ink"
                   style={{ fontFamily: "var(--font-judul)" }}
                 >
                   {profile.chairman.name}
@@ -182,28 +182,28 @@ export default function HomePage() {
             {profile.pillars.map((pillar) => {
               const cardTheme =
                 pillar.theme === "dark"
-                  ? "bg-[#114E0E] text-white"
+                  ? "bg-brand-ink text-white"
                   : pillar.theme === "yellow"
-                    ? "bg-[#F6BE07] text-[#114E0E]"
-                    : "bg-white text-[#114E0E]";
+                    ? "bg-brand-accent text-brand-ink"
+                    : "bg-white text-brand-ink";
               const numTheme =
                 pillar.theme === "dark"
-                  ? "bg-[#F6BE07] text-[#114E0E]"
+                  ? "bg-brand-accent text-brand-ink"
                   : pillar.theme === "yellow"
-                    ? "bg-white text-[#114E0E]"
-                    : "bg-[#E4F3CF] text-[#114E0E]";
+                    ? "bg-white text-brand-ink"
+                    : "bg-brand-tint text-brand-ink";
 
               return (
                 <article key={pillar.number} className={`gz-pil ${cardTheme}`}>
                   <span
-                    className={`mb-5 inline-flex h-12 w-12 items-center justify-center rounded-full border-2 border-[#114E0E] text-[24px] leading-none ${numTheme}`}
+                    className={`mb-5 inline-flex h-12 w-12 items-center justify-center rounded-full border-2 border-brand-ink text-[24px] leading-none ${numTheme}`}
                     style={{ fontFamily: "var(--font-judul)" }}
                   >
                     {pillar.number}
                   </span>
                   <h3
                     className={`m-0 text-[30px] leading-[1.04] font-normal ${
-                      pillar.theme === "dark" ? "text-[#F6BE07]" : "text-[#114E0E]"
+                      pillar.theme === "dark" ? "text-brand-accent" : "text-brand-ink"
                     }`}
                     style={{ fontFamily: "var(--font-judul)" }}
                   >

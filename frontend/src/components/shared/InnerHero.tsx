@@ -40,7 +40,7 @@ export function InnerHero({
             <span className="baris-1">{titleLine1}</span>
             <span className="baris-2">{titleLine2}</span>
           </h1>
-          <p className="mt-5 max-w-[540px] text-[16px] leading-[1.65] font-semibold text-[#114E0E]/90">
+          <p className="mt-5 max-w-[540px] text-[16px] leading-[1.65] font-semibold text-brand-ink/90">
             {description}
           </p>
 
@@ -64,7 +64,7 @@ export function InnerHero({
               {chips.map((chip) => (
                 <li
                   key={chip}
-                  className="rounded-full border-2 border-[#CFE5B4] bg-white/85 px-4 py-1.5 text-[13px] font-bold text-[#114E0E]"
+                  className="rounded-full border-2 border-brand-border bg-white/85 px-4 py-1.5 text-[13px] font-bold text-brand-ink"
                 >
                   {chip}
                 </li>
@@ -82,7 +82,7 @@ export function InnerHero({
           <span className="gz-stiker absolute -top-2 -left-2 z-20">{topSticker}</span>
           <span className="gz-stiker hijau absolute -right-2 -bottom-2 z-20">{bottomSticker}</span>
 
-          <div className="relative z-10 rotate-[1.4deg] rounded-[34px] border-[3px] border-[#114E0E] bg-white p-6 shadow-[10px_10px_0_#114E0E]">
+          <div className="relative z-10 rotate-[1.4deg] rounded-[34px] border-[3px] border-brand-ink bg-white p-6 shadow-[10px_10px_0_var(--brand-ink)]">
             {rightWidget}
           </div>
         </div>

@@ -13,9 +13,9 @@ interface DualMarqueeProps {
 }
 
 const PILL_THEMES = [
-  "bg-[#F6BE07] text-[#114E0E]",
-  "bg-[#5CAF04] text-white",
-  "bg-white text-[#114E0E]",
+  "bg-brand-accent text-brand-ink",
+  "bg-brand-primary text-white",
+  "bg-white text-brand-ink",
 ];
 
 export function DualMarquee({ row1, row2 }: DualMarqueeProps) {
@@ -79,7 +79,7 @@ export function DualMarquee({ row1, row2 }: DualMarqueeProps) {
               className={`gz-chip-pill ${PILL_THEMES[idx % 3]}`}
               style={{ transform: idx % 2 === 0 ? "rotate(-2deg)" : "rotate(1.5deg)" }}
             >
-              <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[#114E0E]/20 bg-[#FFF3C4] text-[18px]">
+              <span className="flex h-9 w-9 items-center justify-center rounded-full border border-brand-ink/20 bg-brand-highlight text-[18px]">
                 {item.emoji}
               </span>
               <span>{item.label}</span>
@@ -97,7 +97,7 @@ export function DualMarquee({ row1, row2 }: DualMarqueeProps) {
               className={`gz-chip-pill ${PILL_THEMES[(idx + 1) % 3]}`}
               style={{ transform: idx % 2 === 0 ? "rotate(1.5deg)" : "rotate(-2deg)" }}
             >
-              <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[#114E0E]/20 bg-[#E4F3CF] text-[18px]">
+              <span className="flex h-9 w-9 items-center justify-center rounded-full border border-brand-ink/20 bg-brand-tint text-[18px]">
                 {item.emoji}
               </span>
               <span>{item.label}</span>

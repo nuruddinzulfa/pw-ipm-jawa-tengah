@@ -61,12 +61,12 @@ export function LeaderTradingCard({
           className="relative aspect-[4/5] w-full overflow-hidden rounded-[30px]"
           style={{
             background:
-              "repeating-linear-gradient(45deg, rgba(255,255,255,0.03) 0, rgba(255,255,255,0.03) 8px, transparent 8px, transparent 16px), linear-gradient(155deg, #1c6b16 0%, #114e0e 65%, #0a3308 100%)",
+              "repeating-linear-gradient(45deg, rgba(255,255,255,0.03) 0, rgba(255,255,255,0.03) 8px, transparent 8px, transparent 16px), linear-gradient(155deg, var(--brand-dark) 0%, var(--brand-ink) 65%, var(--brand-ink-deep) 100%)",
           }}
         >
           {/* Decorative Corner Doodles */}
-          <span className="pointer-events-none absolute top-4 left-4 text-xl text-[#F6BE07]/85" aria-hidden="true">✦</span>
-          <span className="pointer-events-none absolute top-5 right-5 text-2xl text-[#E4F3CF]/70" aria-hidden="true">👑</span>
+          <span className="pointer-events-none absolute top-4 left-4 text-xl text-brand-accent/85" aria-hidden="true">✦</span>
+          <span className="pointer-events-none absolute top-5 right-5 text-2xl text-brand-tint/70" aria-hidden="true">👑</span>
 
           {/* Portrait Photo */}
           <img
@@ -79,7 +79,7 @@ export function LeaderTradingCard({
           <div
             className="pointer-events-none absolute inset-x-0 bottom-0 h-44"
             style={{
-              background: "linear-gradient(180deg, transparent 0%, rgba(17,78,14,0.92) 72%)",
+              background: "linear-gradient(180deg, transparent 0%, rgba(var(--brand-ink-rgb),0.92) 72%)",
             }}
           />
 
@@ -94,7 +94,7 @@ export function LeaderTradingCard({
           {/* Frosted Glass Bottom Nameplate */}
           <div className="g-glass absolute inset-x-3 bottom-3 rounded-[24px] p-4 text-white">
             <div className="mb-1.5 flex flex-wrap items-center gap-1.5">
-              <span className="rounded-full bg-[#F6BE07] px-2.5 py-0.5 text-[11px] font-extrabold text-[#114E0E]">
+              <span className="rounded-full bg-brand-accent px-2.5 py-0.5 text-[11px] font-extrabold text-brand-ink">
                 {position}
               </span>
               <span className="rounded-full bg-white/20 px-2.5 py-0.5 text-[11px] font-bold text-white">

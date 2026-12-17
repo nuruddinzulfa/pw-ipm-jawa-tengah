@@ -23,17 +23,17 @@ export default function KontakPage() {
         topSticker="BALAS CEPAT"
         bottomSticker="NO RIBET"
         rightWidget={
-          <div className="rounded-[24px] bg-[#F3F9E8] p-5">
+          <div className="rounded-[24px] bg-brand-surface p-5">
             <div className="flex items-center justify-between">
-              <span className="inline-flex items-center gap-2 rounded-full bg-[#E4F3CF] px-3 py-1 text-[12px] font-extrabold text-[#114E0E]">
-                <span className="h-2.5 w-2.5 rounded-full bg-[#5CAF04]" />
+              <span className="inline-flex items-center gap-2 rounded-full bg-brand-tint px-3 py-1 text-[12px] font-extrabold text-brand-ink">
+                <span className="h-2.5 w-2.5 rounded-full bg-brand-primary" />
                 Admin Sekretariat Siap Bantu
               </span>
             </div>
-            <p className="mt-4 mb-2 text-[14px] font-bold text-[#114E0E]">
+            <p className="mt-4 mb-2 text-[14px] font-bold text-brand-ink">
               “Halo sobat! Ada undangan, surat, atau ide kolaborasi bidang yang mau dibahas?”
             </p>
-            <div className="text-[12.5px] font-semibold text-[#388204]">
+            <div className="text-[12.5px] font-semibold text-brand-aa">
               Jam layanan: {profile.contact.officeHours}
             </div>
           </div>

@@ -74,19 +74,19 @@ export default async function DepartmentHomePage({ params }: PageProps) {
         topSticker={dept.code}
         bottomSticker="AKTIF"
         rightWidget={
-          <div className="rounded-[24px] bg-gradient-to-br from-[#114E0E] to-[#1C6B16] p-5 text-white">
-            <div className="text-[12px] font-extrabold tracking-wide text-[#F6BE07] uppercase">
+          <div className="rounded-[24px] bg-gradient-to-br from-brand-ink to-brand-dark p-5 text-white">
+            <div className="text-[12px] font-extrabold tracking-wide text-brand-accent uppercase">
               {dept.emoji} {dept.site.tagline}
             </div>
             <div className="mt-4 grid grid-cols-2 gap-3 text-center">
               <div className="rounded-2xl bg-white/12 p-3">
                 <div
-                  className="text-[38px] leading-none text-[#F6BE07]"
+                  className="text-[38px] leading-none text-brand-accent"
                   style={{ fontFamily: "var(--font-judul)" }}
                 >
                   {dept.programs.length}
                 </div>
-                <div className="text-[11.5px] font-bold text-[#E4F3CF]">Program Kerja</div>
+                <div className="text-[11.5px] font-bold text-brand-tint">Program Kerja</div>
               </div>
               <div className="rounded-2xl bg-white/12 p-3">
                 <div
@@ -95,7 +95,7 @@ export default async function DepartmentHomePage({ params }: PageProps) {
                 >
                   {dept.members.length}
                 </div>
-                <div className="text-[11.5px] font-bold text-[#E4F3CF]">Pengurus Aktif</div>
+                <div className="text-[11.5px] font-bold text-brand-tint">Pengurus Aktif</div>
               </div>
               <div className="rounded-2xl bg-white/12 p-3">
                 <div
@@ -104,16 +104,16 @@ export default async function DepartmentHomePage({ params }: PageProps) {
                 >
                   {deptPublications.length}
                 </div>
-                <div className="text-[11.5px] font-bold text-[#E4F3CF]">Publikasi</div>
+                <div className="text-[11.5px] font-bold text-brand-tint">Publikasi</div>
               </div>
               <div className="rounded-2xl bg-white/12 p-3">
                 <div
-                  className="text-[38px] leading-none text-[#F6BE07]"
+                  className="text-[38px] leading-none text-brand-accent"
                   style={{ fontFamily: "var(--font-judul)" }}
                 >
                   {deptKpis[0]?.percentage ?? 0}%
                 </div>
-                <div className="text-[11.5px] font-bold text-[#E4F3CF]">KPI Publik</div>
+                <div className="text-[11.5px] font-bold text-brand-tint">KPI Publik</div>
               </div>
             </div>
           </div>
@@ -142,10 +142,10 @@ export default async function DepartmentHomePage({ params }: PageProps) {
                 key={prog.id}
                 className={`gz-pil flex flex-col justify-between ${
                   idx === 0
-                    ? "bg-[#114E0E] text-white"
+                    ? "bg-brand-ink text-white"
                     : idx === 1
-                      ? "bg-[#F6BE07] text-[#114E0E]"
-                      : "bg-white text-[#114E0E]"
+                      ? "bg-brand-accent text-brand-ink"
+                      : "bg-white text-brand-ink"
                 }`}
               >
                 <div>
@@ -153,7 +153,7 @@ export default async function DepartmentHomePage({ params }: PageProps) {
                     {prog.flagship && (
                       <span
                         className={`rounded-full px-2.5 py-0.5 text-[11px] font-extrabold ${
-                          idx === 0 ? "bg-[#F6BE07] text-[#114E0E]" : "bg-[#114E0E] text-white"
+                          idx === 0 ? "bg-brand-accent text-brand-ink" : "bg-brand-ink text-white"
                         }`}
                       >
                         ★ Unggulan
@@ -161,7 +161,7 @@ export default async function DepartmentHomePage({ params }: PageProps) {
                     )}
                     <span
                       className={`rounded-full px-2.5 py-0.5 text-[11px] font-bold uppercase ${
-                        idx === 0 ? "bg-white/15 text-[#E4F3CF]" : "bg-[#E4F3CF] text-[#114E0E]"
+                        idx === 0 ? "bg-white/15 text-brand-tint" : "bg-brand-tint text-brand-ink"
                       }`}
                     >
                       {prog.status}
@@ -169,7 +169,7 @@ export default async function DepartmentHomePage({ params }: PageProps) {
                   </div>
                   <h3
                     className={`m-0 text-[30px] leading-[1.04] font-normal ${
-                      idx === 0 ? "text-[#F6BE07]" : "text-[#114E0E]"
+                      idx === 0 ? "text-brand-accent" : "text-brand-ink"
                     }`}
                     style={{ fontFamily: "var(--font-judul)" }}
                   >

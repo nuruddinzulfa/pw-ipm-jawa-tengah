@@ -33,17 +33,17 @@ export function GaleriExplorer({ items, departments }: GaleriExplorerProps) {
     <section className="gz-sek pt-4">
       <div className="mx-auto max-w-[1280px]">
         {/* Sticky Floating Filter Capsule */}
-        <div className="mb-10 flex flex-wrap items-center justify-between gap-3 rounded-full border-2 border-[#114E0E] bg-white px-5 py-3 shadow-[0_12px_28px_-14px_rgba(17,78,14,0.45)]">
+        <div className="mb-10 flex flex-wrap items-center justify-between gap-3 rounded-full border-2 border-brand-ink bg-white px-5 py-3 shadow-[0_12px_28px_-14px_rgba(46,20,11,0.45)]">
           <div className="flex flex-wrap gap-2">
             {categories.map((cat) => (
               <button
                 key={cat}
                 type="button"
                 onClick={() => setSelectedCategory(cat)}
-                className={`rounded-full border-2 border-[#114E0E] px-4 py-1 text-[12.5px] font-extrabold transition ${
+                className={`rounded-full border-2 border-brand-ink px-4 py-1 text-[12.5px] font-extrabold transition ${
                   selectedCategory === cat
-                    ? "bg-[#388204] text-white"
-                    : "bg-white text-[#114E0E] hover:bg-[#E4F3CF]"
+                    ? "bg-brand-aa text-white"
+                    : "bg-white text-brand-ink hover:bg-brand-tint"
                 }`}
               >
                 {cat}
@@ -55,7 +55,7 @@ export function GaleriExplorer({ items, departments }: GaleriExplorerProps) {
             value={selectedDept}
             onChange={(e) => setSelectedDept(e.target.value)}
             aria-label="Filter galeri berdasarkan bidang"
-            className="rounded-full border-2 border-[#114E0E] bg-[#F3F9E8] px-4 py-1.5 text-[13px] font-bold text-[#114E0E]"
+            className="rounded-full border-2 border-brand-ink bg-brand-surface px-4 py-1.5 text-[13px] font-bold text-brand-ink"
           >
             <option value="all">Semua Bidang</option>
             <option value="pw">PW IPM Jawa Tengah</option>

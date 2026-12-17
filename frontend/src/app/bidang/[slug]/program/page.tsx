@@ -29,24 +29,24 @@ export default async function DepartmentProgramPage({
             <article key={prog.id} className="gz-card-neo p-7">
               <div className="mb-3 flex flex-wrap gap-2">
                 {prog.flagship && (
-                  <span className="rounded-full bg-[#F6BE07] px-3 py-0.5 text-[11.5px] font-extrabold text-[#114E0E]">
+                  <span className="rounded-full bg-brand-accent px-3 py-0.5 text-[11.5px] font-extrabold text-brand-ink">
                     ★ Program Unggulan
                   </span>
                 )}
-                <span className="rounded-full bg-[#E4F3CF] px-3 py-0.5 text-[11.5px] font-extrabold text-[#114E0E] uppercase">
+                <span className="rounded-full bg-brand-tint px-3 py-0.5 text-[11.5px] font-extrabold text-brand-ink uppercase">
                   {prog.status}
                 </span>
               </div>
               <h2
-                className="m-0 text-[32px] leading-tight font-normal text-[#114E0E]"
+                className="m-0 text-[32px] leading-tight font-normal text-brand-ink"
                 style={{ fontFamily: "var(--font-judul)" }}
               >
                 {prog.title}
               </h2>
-              <p className="mt-2.5 text-[14.5px] leading-relaxed font-medium text-[#114E0E]/85">
+              <p className="mt-2.5 text-[14.5px] leading-relaxed font-medium text-brand-ink/85">
                 {prog.summary}
               </p>
-              <div className="mt-4 flex flex-wrap gap-4 border-t-2 border-dashed border-[#CFE5B4] pt-3 text-[13px] font-bold text-[#388204]">
+              <div className="mt-4 flex flex-wrap gap-4 border-t-2 border-dashed border-brand-border pt-3 text-[13px] font-bold text-brand-aa">
                 <span>📅 {prog.timeline}</span>
                 <span>🎯 {prog.targetAudience}</span>
               </div>

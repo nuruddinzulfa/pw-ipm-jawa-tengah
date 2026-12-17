@@ -29,10 +29,10 @@ export default function MediaPage() {
         rightWidget={
           <div>
             <div className="mb-3 flex items-center justify-between">
-              <span className="text-[12px] font-extrabold tracking-wide text-[#388204] uppercase">
+              <span className="text-[12px] font-extrabold tracking-wide text-brand-aa uppercase">
                 🔥 Lagi rame dibaca
               </span>
-              <span className="rounded-full bg-[#E4F3CF] px-2.5 py-0.5 text-[11px] font-bold text-[#114E0E]">
+              <span className="rounded-full bg-brand-tint px-2.5 py-0.5 text-[11px] font-bold text-brand-ink">
                 Top 3
               </span>
             </div>
@@ -41,16 +41,16 @@ export default function MediaPage() {
                 <Link
                   key={item.id}
                   href={`/media/${item.slug}`}
-                  className="flex items-start gap-3 rounded-2xl border border-[#CFE5B4] bg-[#F3F9E8]/70 p-2.5 transition hover:bg-[#FFF3C4]"
+                  className="flex items-start gap-3 rounded-2xl border border-brand-border bg-brand-surface/70 p-2.5 transition hover:bg-brand-highlight"
                 >
-                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border-2 border-[#114E0E] bg-[#F6BE07] text-[12px] font-extrabold text-[#114E0E]">
+                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border-2 border-brand-ink bg-brand-accent text-[12px] font-extrabold text-brand-ink">
                     {idx + 1}
                   </span>
                   <div className="min-w-0">
-                    <div className="line-clamp-2 text-[13px] leading-snug font-bold text-[#114E0E]">
+                    <div className="line-clamp-2 text-[13px] leading-snug font-bold text-brand-ink">
                       {item.title}
                     </div>
-                    <div className="mt-1 text-[11px] font-semibold text-[#388204]">
+                    <div className="mt-1 text-[11px] font-semibold text-brand-aa">
                       {item.departmentName} • 👁 {item.views}
                     </div>
                   </div>
@@ -63,7 +63,7 @@ export default function MediaPage() {
 
       <Suspense
         fallback={
-          <div className="gz-sek text-center font-bold text-[#114E0E]">Memuat publikasi...</div>
+          <div className="gz-sek text-center font-bold text-brand-ink">Memuat publikasi...</div>
         }
       >
         <MediaExplorer publications={publications} departments={departments} />

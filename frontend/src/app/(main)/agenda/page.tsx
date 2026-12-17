@@ -26,26 +26,26 @@ export default function AgendaPage() {
         topSticker="SAVE THE DATE"
         bottomSticker="GAS IKUT"
         rightWidget={
-          <div className="rounded-[24px] bg-[#114E0E] p-5 text-white">
-            <span className="rounded-full bg-[#F6BE07] px-3 py-0.5 text-[11px] font-extrabold text-[#114E0E]">
+          <div className="rounded-[24px] bg-brand-ink p-5 text-white">
+            <span className="rounded-full bg-brand-accent px-3 py-0.5 text-[11px] font-extrabold text-brand-ink">
               📅 AGENDA TERDEKAT
             </span>
             {nextAgenda && (
               <>
                 <div className="mt-4 flex items-center gap-4">
-                  <div className="flex flex-col items-center justify-center rounded-2xl bg-[#5CAF04] px-4 py-2 text-center">
+                  <div className="flex flex-col items-center justify-center rounded-2xl bg-brand-primary px-4 py-2 text-center">
                     <span
                       className="text-[42px] leading-none"
                       style={{ fontFamily: "var(--font-judul)" }}
                     >
                       {nextAgenda.dayNumber}
                     </span>
-                    <span className="text-[10.5px] font-extrabold text-[#FFF3C4]">
+                    <span className="text-[10.5px] font-extrabold text-brand-highlight">
                       {nextAgenda.monthYear}
                     </span>
                   </div>
                   <div>
-                    <div className="text-[11.5px] font-bold text-[#F6BE07]">
+                    <div className="text-[11.5px] font-bold text-brand-accent">
                       {nextAgenda.departmentName}
                     </div>
                     <div
@@ -56,7 +56,7 @@ export default function AgendaPage() {
                     </div>
                   </div>
                 </div>
-                <div className="mt-4 border-t border-white/20 pt-3 text-[12.5px] font-semibold text-[#E4F3CF]">
+                <div className="mt-4 border-t border-white/20 pt-3 text-[12.5px] font-semibold text-brand-tint">
                   📍 {nextAgenda.location}
                 </div>
               </>

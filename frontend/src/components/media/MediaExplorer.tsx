@@ -42,7 +42,7 @@ export function MediaExplorer({ publications, departments }: MediaExplorerProps)
     <section className="gz-sek pt-4">
       <div className="mx-auto max-w-[1280px]">
         {/* Sticky Floating Search + Global Cross-Department Filter Bar (BR-15) */}
-        <div className="mb-10 rounded-[32px] border-[2.5px] border-[#114E0E] bg-white p-4 shadow-[6px_6px_0_#114E0E] sm:p-5">
+        <div className="mb-10 rounded-[32px] border-[2.5px] border-brand-ink bg-white p-4 shadow-[6px_6px_0_var(--brand-ink)] sm:p-5">
           <div className="flex flex-col gap-3.5 lg:flex-row lg:items-center lg:justify-between">
             <div className="flex flex-1 flex-wrap items-center gap-2.5">
               <input
@@ -51,14 +51,14 @@ export function MediaExplorer({ publications, departments }: MediaExplorerProps)
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Cari berita, artikel, opini lintas bidang..."
                 aria-label="Cari publikasi lintas bidang"
-                className="min-w-[220px] flex-1 rounded-full border-2 border-[#114E0E] bg-[#F3F9E8]/60 px-5 py-2.5 text-[14.5px] font-semibold text-[#114E0E] placeholder:text-[#114E0E]/55"
+                className="min-w-[220px] flex-1 rounded-full border-2 border-brand-ink bg-brand-surface/60 px-5 py-2.5 text-[14.5px] font-semibold text-brand-ink placeholder:text-brand-ink/55"
               />
 
               <select
                 value={selectedDept}
                 onChange={(e) => setSelectedDept(e.target.value)}
                 aria-label="Filter sumber bidang"
-                className="rounded-full border-2 border-[#114E0E] bg-white px-4 py-2.5 text-[13.5px] font-bold text-[#114E0E]"
+                className="rounded-full border-2 border-brand-ink bg-white px-4 py-2.5 text-[13.5px] font-bold text-brand-ink"
               >
                 <option value="all">Semua Sumber (PW & Bidang)</option>
                 <option value="pw">PW IPM Jawa Tengah</option>
@@ -83,16 +83,16 @@ export function MediaExplorer({ publications, departments }: MediaExplorerProps)
                   key={tab.key}
                   type="button"
                   onClick={() => setSelectedType(tab.key)}
-                  className={`rounded-full border-2 border-[#114E0E] px-4 py-1.5 text-[13px] font-extrabold transition ${
+                  className={`rounded-full border-2 border-brand-ink px-4 py-1.5 text-[13px] font-extrabold transition ${
                     selectedType === tab.key
-                      ? "bg-[#388204] text-white shadow-[0_3px_0_#114E0E]"
-                      : "bg-white text-[#114E0E] hover:bg-[#E4F3CF]"
+                      ? "bg-brand-aa text-white shadow-[0_3px_0_var(--brand-ink)]"
+                      : "bg-white text-brand-ink hover:bg-brand-tint"
                   }`}
                 >
                   {tab.label}
                 </button>
               ))}
-              <span className="rounded-full bg-[#F6BE07] px-3.5 py-1.5 text-[12.5px] font-extrabold text-[#114E0E]">
+              <span className="rounded-full bg-brand-accent px-3.5 py-1.5 text-[12.5px] font-extrabold text-brand-ink">
                 {filtered.length} hasil
               </span>
             </div>
@@ -100,17 +100,17 @@ export function MediaExplorer({ publications, departments }: MediaExplorerProps)
         </div>
 
         {/* Cream Rounded Band Content Area (1:1 ipmlamongan.my.id /berita) */}
-        <div className="rounded-[48px] bg-[#F3F9E8] p-5 sm:p-9 lg:rounded-[64px] lg:p-11">
+        <div className="rounded-[48px] bg-brand-surface p-5 sm:p-9 lg:rounded-[64px] lg:p-11">
           {filtered.length === 0 ? (
-            <div className="rounded-[34px] border-2 border-[#114E0E] bg-white p-12 text-center">
+            <div className="rounded-[34px] border-2 border-brand-ink bg-white p-12 text-center">
               <div className="text-4xl">🔎</div>
               <h3
-                className="mt-3 mb-1 text-[34px] font-normal text-[#114E0E]"
+                className="mt-3 mb-1 text-[34px] font-normal text-brand-ink"
                 style={{ fontFamily: "var(--font-judul)" }}
               >
                 TIDAK ADA PUBLIKASI YANG COCOK
               </h3>
-              <p className="mx-auto max-w-[420px] text-[14.5px] font-semibold text-[#114E0E]/80">
+              <p className="mx-auto max-w-[420px] text-[14.5px] font-semibold text-brand-ink/80">
                 Coba gunakan kata kunci lain atau ubah filter sumber bidang.
               </p>
               <button
@@ -127,12 +127,12 @@ export function MediaExplorer({ publications, departments }: MediaExplorerProps)
             </div>
           ) : (
             <>
-              {/* Full-Width Soft-Yellow (#FFF3C4) Featured Card */}
+              {/* Full-Width Highlight Featured Card */}
               <Link
                 href={`/media/${featured.slug}`}
-                className="group mb-8 grid grid-cols-1 items-center gap-7 rounded-[40px_40px_40px_12px] border-[2.5px] border-[#114E0E] bg-[#FFF3C4] p-5 shadow-[8px_8px_0_#114E0E] transition hover:-translate-y-1 lg:grid-cols-[1.05fr_1fr] lg:p-7"
+                className="group mb-8 grid grid-cols-1 items-center gap-7 rounded-[40px_40px_40px_12px] border-[2.5px] border-brand-ink bg-brand-highlight p-5 shadow-[8px_8px_0_var(--brand-ink)] transition hover:-translate-y-1 lg:grid-cols-[1.05fr_1fr] lg:p-7"
               >
-                <div className="overflow-hidden rounded-[28px] border-2 border-[#114E0E]">
+                <div className="overflow-hidden rounded-[28px] border-2 border-brand-ink">
                   <img
                     src={featured.featuredImage}
                     alt={featured.title}
@@ -141,43 +141,43 @@ export function MediaExplorer({ publications, departments }: MediaExplorerProps)
                 </div>
                 <div>
                   <div className="mb-3 flex flex-wrap items-center gap-2">
-                    <span className="rounded-full bg-[#114E0E] px-3 py-1 text-[11.5px] font-extrabold text-[#F6BE07]">
+                    <span className="rounded-full bg-brand-ink px-3 py-1 text-[11.5px] font-extrabold text-brand-accent">
                       ⭐ PILIHAN REDAKSI
                     </span>
-                    <span className="rounded-full bg-white px-3 py-1 text-[11.5px] font-extrabold text-[#114E0E]">
+                    <span className="rounded-full bg-white px-3 py-1 text-[11.5px] font-extrabold text-brand-ink">
                       {featured.category}
                     </span>
-                    <span className="rounded-full bg-[#E4F3CF] px-3 py-1 text-[11.5px] font-extrabold text-[#114E0E]">
+                    <span className="rounded-full bg-brand-tint px-3 py-1 text-[11.5px] font-extrabold text-brand-ink">
                       Sumber: {featured.departmentName}
                     </span>
                   </div>
 
-                  <div className="flex flex-wrap gap-3 text-[12.5px] font-bold text-[#388204]">
+                  <div className="flex flex-wrap gap-3 text-[12.5px] font-bold text-brand-aa">
                     <span>📅 {featured.publishedLabel}</span>
                     <span>👁 {featured.views} dibaca</span>
                     <span>⏱ {featured.readTimeMinutes} mnt baca</span>
                   </div>
 
                   <h2
-                    className="mt-2.5 mb-3 text-[clamp(30px,3.6vw,46px)] leading-[1.02] font-normal text-[#114E0E] group-hover:text-[#388204]"
+                    className="mt-2.5 mb-3 text-[clamp(30px,3.6vw,46px)] leading-[1.02] font-normal text-brand-ink group-hover:text-brand-aa"
                     style={{ fontFamily: "var(--font-judul)" }}
                   >
                     {featured.title}
                   </h2>
 
-                  <p className="m-0 text-[15px] leading-relaxed font-semibold text-[#114E0E]/85">
+                  <p className="m-0 text-[15px] leading-relaxed font-semibold text-brand-ink/85">
                     {featured.excerpt}
                   </p>
 
                   <div className="mt-5 flex items-center gap-3">
-                    <span className="flex h-9 w-9 items-center justify-center rounded-full border-2 border-[#114E0E] bg-[#F6BE07] text-[13px] font-extrabold text-[#114E0E]">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-full border-2 border-brand-ink bg-brand-accent text-[13px] font-extrabold text-brand-ink">
                       {featured.authorName.charAt(0)}
                     </span>
                     <div className="leading-tight">
-                      <div className="text-[13.5px] font-extrabold text-[#114E0E]">
+                      <div className="text-[13.5px] font-extrabold text-brand-ink">
                         {featured.authorName}
                       </div>
-                      <div className="text-[12px] font-semibold text-[#388204]">
+                      <div className="text-[12px] font-semibold text-brand-aa">
                         {featured.authorRole}
                       </div>
                     </div>
@@ -192,15 +192,15 @@ export function MediaExplorer({ publications, departments }: MediaExplorerProps)
                     <Link
                       key={item.id}
                       href={`/media/${item.slug}`}
-                      className="group flex flex-col overflow-hidden rounded-[34px_34px_34px_10px] border-2 border-[#114E0E] bg-white shadow-[5px_5px_0_#114E0E] transition hover:-translate-y-1.5"
+                      className="group flex flex-col overflow-hidden rounded-[34px_34px_34px_10px] border-2 border-brand-ink bg-white shadow-[5px_5px_0_var(--brand-ink)] transition hover:-translate-y-1.5"
                     >
-                      <div className="relative aspect-[16/10] overflow-hidden border-b-2 border-[#114E0E]">
+                      <div className="relative aspect-[16/10] overflow-hidden border-b-2 border-brand-ink">
                         <img
                           src={item.featuredImage}
                           alt={item.title}
                           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                         />
-                        <span className="absolute top-3 left-3 rounded-full border border-[#114E0E] bg-[#F6BE07] px-2.5 py-0.5 text-[11px] font-extrabold text-[#114E0E]">
+                        <span className="absolute top-3 left-3 rounded-full border border-brand-ink bg-brand-accent px-2.5 py-0.5 text-[11px] font-extrabold text-brand-ink">
                           {item.category}
                         </span>
                       </div>
@@ -208,23 +208,23 @@ export function MediaExplorer({ publications, departments }: MediaExplorerProps)
                       <div className="flex flex-1 flex-col justify-between p-5">
                         <div>
                           <div className="mb-2 flex flex-wrap items-center justify-between gap-2 text-[12px] font-bold">
-                            <span className="rounded-full bg-[#E4F3CF] px-2.5 py-0.5 text-[#114E0E]">
+                            <span className="rounded-full bg-brand-tint px-2.5 py-0.5 text-brand-ink">
                               {item.departmentName}
                             </span>
-                            <span className="text-[#388204]">{item.publishedLabel}</span>
+                            <span className="text-brand-aa">{item.publishedLabel}</span>
                           </div>
                           <h3
-                            className="m-0 text-[28px] leading-[1.06] font-normal text-[#114E0E] group-hover:text-[#388204]"
+                            className="m-0 text-[28px] leading-[1.06] font-normal text-brand-ink group-hover:text-brand-aa"
                             style={{ fontFamily: "var(--font-judul)" }}
                           >
                             {item.title}
                           </h3>
-                          <p className="mt-2 mb-0 line-clamp-3 text-[13.5px] leading-relaxed font-medium text-[#114E0E]/80">
+                          <p className="mt-2 mb-0 line-clamp-3 text-[13.5px] leading-relaxed font-medium text-brand-ink/80">
                             {item.excerpt}
                           </p>
                         </div>
 
-                        <div className="mt-4 flex items-center justify-between border-t border-dashed border-[#CFE5B4] pt-3 text-[12px] font-bold text-[#388204]">
+                        <div className="mt-4 flex items-center justify-between border-t border-dashed border-brand-border pt-3 text-[12px] font-bold text-brand-aa">
                           <span>{item.authorName}</span>
                           <span>{item.readTimeMinutes} mnt →</span>
                         </div>

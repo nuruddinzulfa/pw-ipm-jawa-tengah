@@ -1,2 +1,18 @@
 @import "tailwindcss";
 @import "../styles/tokens.css";
+
+@theme inline {
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-primary-hover: var(--brand-primary-hover);
+  --color-brand-aa: var(--brand-aa);
+  --color-brand-ink: var(--brand-ink);
+  --color-brand-dark: var(--brand-dark);
+  --color-brand-ink-deep: var(--brand-ink-deep);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-accent-dark: var(--brand-accent-dark);
+  --color-brand-surface: var(--brand-surface);
+  --color-brand-tint: var(--brand-tint);
+  --color-brand-border: var(--brand-border);
+  --color-brand-highlight: var(--brand-highlight);
+  --color-brand-phone-bg: var(--brand-phone-bg);
+}

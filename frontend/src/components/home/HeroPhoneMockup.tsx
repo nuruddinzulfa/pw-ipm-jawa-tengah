@@ -15,7 +15,7 @@ const INITIAL_MESSAGES: ChatMessage[] = [
     id: 1,
     sender: "bot",
     text: "Halo sobat pelajar Jateng! 👋 Selamat datang di portal baru PW IPM Jawa Tengah.",
-    reaction: "💚",
+    reaction: "🧡",
   },
   {
     id: 2,
@@ -119,30 +119,30 @@ export function HeroPhoneMockup() {
       <div className="gz-ip relative z-10">
         <div className="gz-ip-layar">
           {/* Top Status Bar + Dynamic Island */}
-          <div className="flex items-center justify-between bg-[#114E0E] px-5 pt-3 pb-1.5 text-[11px] font-bold text-white">
+          <div className="flex items-center justify-between bg-brand-ink px-5 pt-3 pb-1.5 text-[11px] font-bold text-white">
             <span className="inline-flex items-center gap-1">
               <span>{clockText}</span>
-              <span className="text-[#F6BE07]">☀</span>
+              <span className="text-brand-accent">☀</span>
             </span>
             <span className="h-[18px] w-[72px] rounded-full bg-black" aria-hidden="true" />
             <span className="text-[10px] tracking-tighter">5G 100%</span>
           </div>
 
           {/* Dark Green Chat Header */}
-          <div className="flex items-center gap-2.5 bg-[#114E0E] px-4 pt-1 pb-3 text-white">
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border-2 border-[#114E0E] bg-[#F6BE07] font-extrabold text-[#114E0E]">
+          <div className="flex items-center gap-2.5 bg-brand-ink px-4 pt-1 pb-3 text-white">
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border-2 border-brand-ink bg-brand-accent font-extrabold text-brand-ink">
               I
             </span>
             <div className="leading-tight">
               <div className="text-[13.5px] font-bold">IPM Jawa Tengah</div>
-              <div className="flex items-center gap-1.5 text-[11px] font-semibold text-[#E4F3CF]">
-                <span className="inline-block h-2 w-2 rounded-full bg-[#5CAF04]" />
+              <div className="flex items-center gap-1.5 text-[11px] font-semibold text-brand-tint">
+                <span className="inline-block h-2 w-2 rounded-full bg-brand-primary" />
                 lagi online
               </div>
             </div>
           </div>
 
-          {/* Scrollable #F1F8E7 Message Feed */}
+          {/* Scrollable Warm Message Feed */}
           <div className="relative flex flex-1 flex-col gap-2.5 overflow-y-auto p-3.5">
             {bursts.map((b) => (
               <span
@@ -165,7 +165,7 @@ export function HeroPhoneMockup() {
                     type="button"
                     onClick={() => triggerReactionBurst(msg.reaction!)}
                     title="Klik untuk reaksi!"
-                    className="ml-1.5 inline-flex h-6 w-6 items-center justify-center rounded-full border border-[#114E0E]/20 bg-white/95 text-[12px] shadow-sm transition hover:scale-125"
+                    className="ml-1.5 inline-flex h-6 w-6 items-center justify-center rounded-full border border-brand-ink/20 bg-white/95 text-[12px] shadow-sm transition hover:scale-125"
                   >
                     {msg.reaction}
                   </button>
@@ -175,22 +175,22 @@ export function HeroPhoneMockup() {
 
             {typing && (
               <div className="gz-gel k inline-flex items-center gap-1 py-2.5">
-                <span className="h-2 w-2 animate-bounce rounded-full bg-[#5CAF04]" />
-                <span className="h-2 w-2 animate-bounce rounded-full bg-[#5CAF04] [animation-delay:0.15s]" />
-                <span className="h-2 w-2 animate-bounce rounded-full bg-[#5CAF04] [animation-delay:0.3s]" />
+                <span className="h-2 w-2 animate-bounce rounded-full bg-brand-primary" />
+                <span className="h-2 w-2 animate-bounce rounded-full bg-brand-primary [animation-delay:0.15s]" />
+                <span className="h-2 w-2 animate-bounce rounded-full bg-brand-primary [animation-delay:0.3s]" />
               </div>
             )}
           </div>
 
           {/* Interactive Quick-Reply Pills */}
-          <div className="border-t border-[#CFE5B4] bg-white/90 p-2.5">
+          <div className="border-t border-brand-border bg-white/90 p-2.5">
             <div className="flex flex-wrap gap-1.5">
               {QUICK_REPLIES.map((qr) => (
                 <button
                   key={qr.label}
                   type="button"
                   onClick={() => handleQuickReply(qr)}
-                  className="rounded-full border-[1.5px] border-[#114E0E] bg-[#FFF3C4] px-2.5 py-1 text-[11px] font-bold text-[#114E0E] shadow-[0_2px_0_#114E0E] transition hover:-translate-y-0.5 hover:bg-[#F6BE07]"
+                  className="rounded-full border-[1.5px] border-brand-ink bg-brand-highlight px-2.5 py-1 text-[11px] font-bold text-brand-ink shadow-[0_2px_0_var(--brand-ink)] transition hover:-translate-y-0.5 hover:bg-brand-accent"
                 >
                   {qr.label}
                 </button>

@@ -24,16 +24,16 @@ export function DarkCtaBanner({
     <section id="kontak" className="gz-kontak">
       {/* Decorative Translucent Corner Circles */}
       <div
-        className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-[#5CAF04]/25"
+        className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-brand-primary/25"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute -bottom-28 -left-24 h-80 w-80 rounded-full bg-[#F6BE07]/15"
+        className="pointer-events-none absolute -bottom-28 -left-24 h-80 w-80 rounded-full bg-brand-accent/15"
         aria-hidden="true"
       />
 
       {/* Top Continuous Yellow Marquee Ticker */}
-      <div className="overflow-hidden border-b-2 border-white/15 bg-[#F6BE07] py-2.5 text-[#114E0E]">
+      <div className="overflow-hidden border-b-2 border-white/15 bg-brand-accent py-2.5 text-brand-ink">
         <div
           className="animate-ticker flex w-max whitespace-nowrap text-[24px] leading-none tracking-[0.04em]"
           style={{ fontFamily: "var(--font-judul)" }}
@@ -48,7 +48,7 @@ export function DarkCtaBanner({
         {/* Left Huge Display CTA */}
         <div>
           <h2
-            className="m-0 text-[clamp(44px,6.5vw,92px)] leading-[0.92] font-normal text-[#F6BE07]"
+            className="m-0 text-[clamp(44px,6.5vw,92px)] leading-[0.92] font-normal text-brand-accent"
             style={{ fontFamily: "var(--font-judul)" }}
           >
             {title}
@@ -70,45 +70,45 @@ export function DarkCtaBanner({
         <div className="flex flex-col gap-4">
           <Link
             href="/kontak"
-            className="self-start rounded-[28px_28px_28px_8px] border-2 border-[#114E0E] bg-white px-5 py-4 !text-[#114E0E] shadow-[5px_5px_0_#F6BE07] transition hover:-translate-y-1"
+            className="self-start rounded-[28px_28px_28px_8px] border-2 border-brand-ink bg-white px-5 py-4 !text-brand-ink shadow-[5px_5px_0_var(--brand-accent)] transition hover:-translate-y-1"
           >
             <div
-              className="text-[22px] leading-none text-[#114E0E]"
+              className="text-[22px] leading-none text-brand-ink"
               style={{ fontFamily: "var(--font-judul)" }}
             >
               💬 CHAT SEKRETARIAT
             </div>
-            <div className="mt-1 text-[13px] font-semibold text-[#388204]">
+            <div className="mt-1 text-[13px] font-semibold text-brand-aa">
               Respon cepat jam kerja & kanal resmi PW
             </div>
           </Link>
 
           <Link
             href="/bidang/ti"
-            className="self-end rounded-[28px_28px_8px_28px] border-2 border-[#114E0E] bg-[#F6BE07] px-5 py-4 !text-[#114E0E] shadow-[5px_5px_0_#0A2F08] transition hover:-translate-y-1"
+            className="self-end rounded-[28px_28px_8px_28px] border-2 border-brand-ink bg-brand-accent px-5 py-4 !text-brand-ink shadow-[5px_5px_0_var(--brand-ink-deep)] transition hover:-translate-y-1"
           >
             <div
-              className="text-[22px] leading-none text-[#114E0E]"
+              className="text-[22px] leading-none text-brand-ink"
               style={{ fontFamily: "var(--font-judul)" }}
             >
               🚀 JELAJAHI SUBWEBSITE BIDANG
             </div>
-            <div className="mt-1 text-[13px] font-bold text-[#114E0E]">
+            <div className="mt-1 text-[13px] font-bold text-brand-ink">
               Akses program kerja & publikasi tiap bidang
             </div>
           </Link>
 
           <Link
             href="/kpi"
-            className="self-start rounded-[28px_28px_28px_8px] border-2 border-[#114E0E] bg-white px-5 py-4 !text-[#114E0E] shadow-[5px_5px_0_#5CAF04] transition hover:-translate-y-1"
+            className="self-start rounded-[28px_28px_28px_8px] border-2 border-brand-ink bg-white px-5 py-4 !text-brand-ink shadow-[5px_5px_0_var(--brand-primary)] transition hover:-translate-y-1"
           >
             <div
-              className="text-[22px] leading-none text-[#114E0E]"
+              className="text-[22px] leading-none text-brand-ink"
               style={{ fontFamily: "var(--font-judul)" }}
             >
               📊 PANTAU KPI PUBLIK
             </div>
-            <div className="mt-1 text-[13px] font-semibold text-[#388204]">
+            <div className="mt-1 text-[13px] font-semibold text-brand-aa">
               Transparansi capaian terverifikasi PW IPM Jateng
             </div>
           </Link>
@@ -117,7 +117,7 @@ export function DarkCtaBanner({
         {/* Right Waving IPMawan & IPMawati Mascot Pair */}
         <div className="relative mx-auto flex max-w-[270px] flex-col items-center">
           <span className="gz-ping mb-3 -rotate-3 self-end">👋 Halo, sobat Jateng!</span>
-          <div className="animate-sway overflow-hidden rounded-[34px] border-[3px] border-[#F6BE07] bg-[#114E0E] p-1.5 shadow-[8px_8px_0_#0A2F08]">
+          <div className="animate-sway overflow-hidden rounded-[34px] border-[3px] border-brand-accent bg-brand-ink p-1.5 shadow-[8px_8px_0_var(--brand-ink-deep)]">
             <img
               src="/images/mascots-wave.jpg"
               alt="Maskot IPMawan dan IPMawati PW IPM Jawa Tengah melambai"

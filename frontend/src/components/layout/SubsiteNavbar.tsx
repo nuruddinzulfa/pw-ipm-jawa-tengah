@@ -61,13 +61,13 @@ export function SubsiteNavbar({ department, basePath, mainSiteHref }: SubsiteNav
             <BrandEmblem size={40} className="nav-brand-emblem" />
             <div className="leading-none">
               <span
-                className="flex items-center gap-1.5 text-[21px] tracking-[0.02em] text-[#114E0E]"
+                className="flex items-center gap-1.5 text-[21px] tracking-[0.02em] text-brand-ink"
                 style={{ fontFamily: "var(--font-judul)" }}
               >
                 <span>{department.emoji}</span>
                 <span>{department.shortName}</span>
               </span>
-              <span className="block text-[10.5px] font-bold tracking-[0.04em] text-[#388204] uppercase">
+              <span className="block text-[10.5px] font-bold tracking-[0.04em] text-brand-aa uppercase">
                 PW IPM Jawa Tengah
               </span>
             </div>
@@ -75,7 +75,7 @@ export function SubsiteNavbar({ department, basePath, mainSiteHref }: SubsiteNav
 
           <Link
             href={mainSiteHref}
-            className="hidden rounded-full border border-[#CFE5B4] bg-[#F3F9E8] px-3 py-1 text-[12px] font-bold text-[#114E0E] transition hover:bg-[#E4F3CF] sm:inline-flex"
+            className="hidden rounded-full border border-brand-border bg-brand-surface px-3 py-1 text-[12px] font-bold text-brand-ink transition hover:bg-brand-tint sm:inline-flex"
           >
             ← Portal PW
           </Link>
@@ -113,7 +113,7 @@ export function SubsiteNavbar({ department, basePath, mainSiteHref }: SubsiteNav
           <div className="flex flex-col gap-1.5">
             <Link
               href={mainSiteHref}
-              className="rounded-full bg-[#F3F9E8] px-4 py-2.5 text-[13.5px] font-bold text-[#388204]"
+              className="rounded-full bg-brand-surface px-4 py-2.5 text-[13.5px] font-bold text-brand-aa"
             >
               ← Kembali ke Portal Utama PW IPM Jateng
             </Link>
@@ -122,13 +122,13 @@ export function SubsiteNavbar({ department, basePath, mainSiteHref }: SubsiteNav
                 key={item.href}
                 href={item.href}
                 className={`rounded-full px-4 py-3 text-[15px] font-bold ${
-                  isActive(item.href) ? "bg-[#388204] text-white" : "text-[#114E0E] hover:bg-[#F3F9E8]"
+                  isActive(item.href) ? "bg-brand-aa text-white" : "text-brand-ink hover:bg-brand-surface"
                 }`}
               >
                 {item.label}
               </Link>
             ))}
-            <div className="mt-2 border-t-2 border-dashed border-[#CFE5B4] pt-3">
+            <div className="mt-2 border-t-2 border-dashed border-brand-border pt-3">
               <Link href={toHref("/kpi")} className="nav-cta flex w-full justify-center">
                 📊 KPI {department.shortName}
               </Link>

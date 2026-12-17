@@ -25,17 +25,17 @@ export default function GaleriPage() {
         topSticker="MOMEN SERU"
         bottomSticker="DOWNLOAD"
         rightWidget={
-          <div className="relative overflow-hidden rounded-[22px] border-2 border-[#114E0E] bg-[#F3F9E8] p-2.5">
+          <div className="relative overflow-hidden rounded-[22px] border-2 border-brand-ink bg-brand-surface p-2.5">
             <img
               src={items[0]?.imageUrl ?? "/images/muswil-conference.jpg"}
               alt="Cuplikan album galeri PW IPM Jawa Tengah"
               className="aspect-[4/3] w-full rounded-[16px] object-cover"
             />
             <div className="mt-2.5 flex items-center justify-between px-1">
-              <span className="text-[13px] font-extrabold text-[#114E0E]">
+              <span className="text-[13px] font-extrabold text-brand-ink">
                 📸 {items.length} Momen Terdokumentasi
               </span>
-              <span className="rounded-full bg-[#F6BE07] px-2.5 py-0.5 text-[11px] font-extrabold text-[#114E0E]">
+              <span className="rounded-full bg-brand-accent px-2.5 py-0.5 text-[11px] font-extrabold text-brand-ink">
                 2026
               </span>
             </div>

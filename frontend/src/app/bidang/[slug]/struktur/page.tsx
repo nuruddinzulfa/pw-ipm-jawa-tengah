@@ -30,22 +30,22 @@ export default async function DepartmentStrukturPage({
           {dept.members.map((member, idx) => (
             <article
               key={member.id}
-              className={`rounded-[32px_32px_32px_10px] border-[2.5px] border-[#114E0E] p-6 text-center ${
+              className={`rounded-[32px_32px_32px_10px] border-[2.5px] border-brand-ink p-6 text-center ${
                 idx === 0
-                  ? "bg-[#114E0E] text-white shadow-[7px_7px_0_#F6BE07]"
-                  : "bg-white text-[#114E0E] shadow-[6px_6px_0_#114E0E]"
+                  ? "bg-brand-ink text-white shadow-[7px_7px_0_var(--brand-accent)]"
+                  : "bg-white text-brand-ink shadow-[6px_6px_0_var(--brand-ink)]"
               }`}
             >
               <div
-                className={`mx-auto mb-4 flex h-20 w-20 items-center justify-center rounded-full border-2 border-[#114E0E] text-[30px] font-extrabold ${
-                  idx === 0 ? "bg-[#F6BE07] text-[#114E0E]" : "bg-[#E4F3CF] text-[#114E0E]"
+                className={`mx-auto mb-4 flex h-20 w-20 items-center justify-center rounded-full border-2 border-brand-ink text-[30px] font-extrabold ${
+                  idx === 0 ? "bg-brand-accent text-brand-ink" : "bg-brand-tint text-brand-ink"
                 }`}
               >
                 {member.name.charAt(0)}
               </div>
               <span
                 className={`inline-block rounded-full px-3 py-0.5 text-[11px] font-extrabold ${
-                  idx === 0 ? "bg-white/20 text-[#F6BE07]" : "bg-[#FFF3C4] text-[#114E0E]"
+                  idx === 0 ? "bg-white/20 text-brand-accent" : "bg-brand-highlight text-brand-ink"
                 }`}
               >
                 {member.position}

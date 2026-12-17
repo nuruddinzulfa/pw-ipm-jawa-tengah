@@ -6,7 +6,7 @@ export function NewsBento({ publications }: { publications: Publication[] }) {
   if (publications.length === 0) {
     return (
       <div className="gz-card-speech p-10 text-center">
-        <p className="text-[16px] font-bold text-[#114E0E]">Belum ada publikasi yang diterbitkan.</p>
+        <p className="text-[16px] font-bold text-brand-ink">Belum ada publikasi yang diterbitkan.</p>
       </div>
     );
   }
@@ -29,23 +29,23 @@ export function NewsBento({ publications }: { publications: Publication[] }) {
 
         <div className="relative z-10">
           <div className="mb-3 flex flex-wrap items-center gap-2">
-            <span className="rounded-full bg-white px-3 py-1 text-[12px] font-extrabold text-[#114E0E]">
+            <span className="rounded-full bg-white px-3 py-1 text-[12px] font-extrabold text-brand-ink">
               🔥 Lagi rame
             </span>
-            <span className="rounded-full bg-[#F6BE07] px-3 py-1 text-[12px] font-extrabold text-[#114E0E]">
+            <span className="rounded-full bg-brand-accent px-3 py-1 text-[12px] font-extrabold text-brand-ink">
               {featured.category}
             </span>
-            <span className="rounded-full border border-white/30 bg-[#114E0E]/80 px-3 py-1 text-[12px] font-bold text-[#E4F3CF]">
+            <span className="rounded-full border border-white/30 bg-brand-ink/80 px-3 py-1 text-[12px] font-bold text-brand-tint">
               {featured.departmentName}
             </span>
           </div>
 
-          <div className="text-[13px] font-bold text-[#F6BE07]">
+          <div className="text-[13px] font-bold text-brand-accent">
             {featured.publishedLabel} • {featured.readTimeMinutes} menit baca
           </div>
 
           <h3
-            className="mt-2 mb-3 text-[clamp(30px,4vw,52px)] leading-[1.02] font-normal text-white group-hover:text-[#FFF3C4]"
+            className="mt-2 mb-3 text-[clamp(30px,4vw,52px)] leading-[1.02] font-normal text-white group-hover:text-brand-highlight"
             style={{ fontFamily: "var(--font-judul)" }}
           >
             {featured.title}
@@ -73,16 +73,16 @@ export function NewsBento({ publications }: { publications: Publication[] }) {
 
           <div className="relative z-10">
             <div className="mb-2 flex flex-wrap items-center gap-2">
-              <span className="rounded-full bg-[#F6BE07] px-2.5 py-0.5 text-[11.5px] font-extrabold text-[#114E0E]">
+              <span className="rounded-full bg-brand-accent px-2.5 py-0.5 text-[11.5px] font-extrabold text-brand-ink">
                 {item.category}
               </span>
-              <span className="rounded-full border border-white/25 bg-[#114E0E]/80 px-2.5 py-0.5 text-[11.5px] font-bold text-[#E4F3CF]">
+              <span className="rounded-full border border-white/25 bg-brand-ink/80 px-2.5 py-0.5 text-[11.5px] font-bold text-brand-tint">
                 {item.departmentName}
               </span>
             </div>
-            <div className="text-[12.5px] font-bold text-[#F6BE07]">{item.publishedLabel}</div>
+            <div className="text-[12.5px] font-bold text-brand-accent">{item.publishedLabel}</div>
             <h3
-              className="mt-1 mb-0 text-[clamp(24px,2.8vw,34px)] leading-[1.04] font-normal text-white group-hover:text-[#FFF3C4]"
+              className="mt-1 mb-0 text-[clamp(24px,2.8vw,34px)] leading-[1.04] font-normal text-white group-hover:text-brand-highlight"
               style={{ fontFamily: "var(--font-judul)" }}
             >
               {item.title}
@@ -98,7 +98,7 @@ export function EditorialList({ publications }: { publications: Publication[] })
   if (publications.length === 0) {
     return (
       <div className="gz-card-speech max-w-[980px] p-8 text-center">
-        <p className="m-0 font-bold text-[#114E0E]">Belum ada tulisan pelajar yang tersedia.</p>
+        <p className="m-0 font-bold text-brand-ink">Belum ada tulisan pelajar yang tersedia.</p>
       </div>
     );
   }
@@ -113,26 +113,26 @@ export function EditorialList({ publications }: { publications: Publication[] })
         >
           <div>
             <div className="mb-2 flex flex-wrap items-center gap-2 text-[12.5px] font-bold">
-              <span className="rounded-full bg-[#E4F3CF] px-3 py-0.5 text-[#114E0E]">
+              <span className="rounded-full bg-brand-tint px-3 py-0.5 text-brand-ink">
                 {item.category}
               </span>
-              <span className="rounded-full bg-[#FFF3C4] px-3 py-0.5 text-[#114E0E]">
+              <span className="rounded-full bg-brand-highlight px-3 py-0.5 text-brand-ink">
                 {item.departmentName}
               </span>
-              <span className="text-[#388204]">{item.publishedLabel}</span>
+              <span className="text-brand-aa">{item.publishedLabel}</span>
             </div>
             <h3
-              className="m-0 text-[clamp(24px,3vw,34px)] leading-[1.04] font-normal text-[#114E0E]"
+              className="m-0 text-[clamp(24px,3vw,34px)] leading-[1.04] font-normal text-brand-ink"
               style={{ fontFamily: "var(--font-judul)" }}
             >
               {item.title}
             </h3>
-            <p className="mt-2 mb-0 line-clamp-2 text-[14.5px] font-medium text-[#114E0E]/80">
+            <p className="mt-2 mb-0 line-clamp-2 text-[14.5px] font-medium text-brand-ink/80">
               {item.excerpt}
             </p>
           </div>
 
-          <div className="order-first overflow-hidden rounded-[22px] shadow-[0_0_0_3px_rgba(246,190,7,0.92)] sm:order-last">
+          <div className="order-first overflow-hidden rounded-[22px] shadow-[0_0_0_3px_rgba(245,183,0,0.92)] sm:order-last">
             <img
               src={item.featuredImage}
               alt={item.title}
